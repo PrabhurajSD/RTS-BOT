@@ -1,0 +1,1163 @@
+{
+  "metadata": {
+    "total_departments": 8,
+    "total_services": 64,
+    "total_documents": 657,
+    "source": "RTS Service Wise Doc List.xlsx"
+  },
+  "departments": {
+    "Drainage": {
+      "name": "Drainage",
+      "service_count": 1,
+      "services": {
+        "Sewage Connection": {
+          "name": "Sewage Connection",
+          "document_count": 7,
+          "documents": [
+            "Four Copies Of Maps",
+            "Tax Department Certificate Of No Arrears",
+            "Certificate Of Society",
+            "Copy of Building Permit Consent Letter",
+            "Copy of Power of Attorney (If Required)",
+            "Ownership Documents",
+            "Plumber License Certificate"
+          ],
+          "searchable_text": "Department: Drainage. Service: Sewage Connection. Required documents: Four Copies Of Maps, Tax Department Certificate Of No Arrears, Certificate Of Society, Copy of Building Permit Consent Letter, Copy of Power of Attorney (If Required), Ownership Documents, Plumber License Certificate"
+        }
+      }
+    },
+    "ENCROACHMENT": {
+      "name": "ENCROACHMENT",
+      "service_count": 2,
+      "services": {
+        "Permitting Pavilion / Arch / Running Pavilion": {
+          "name": "Permitting Pavilion / Arch / Running Pavilion",
+          "document_count": 3,
+          "documents": [
+            "Information (Circular) About Organized Program",
+            "Detailed Map Of Respective Location.",
+            "Local Police Station/ Traffic Police Department's NOC From Eligible Person According To Law And Order"
+          ],
+          "searchable_text": "Department: ENCROACHMENT. Service: Permitting Pavilion / Arch / Running Pavilion. Required documents: Information (Circular) About Organized Program, Detailed Map Of Respective Location., Local Police Station/ Traffic Police Department's NOC From Eligible Person According To Law And Order"
+        },
+        "Placing Building Materials On Public Roads Of Pune Municipal Corporation / Issuing License For Hill Construction / Renovating": {
+          "name": "Placing Building Materials On Public Roads Of Pune Municipal Corporation / Issuing License For Hill Construction / Renovating",
+          "document_count": 4,
+          "documents": [
+            "Building Commencement Certificate",
+            "Application With Detail Information In Departmental Format ( Form -D)",
+            "Detailed Map Of Respective Location",
+            "Old License/Receipt For Renewal"
+          ],
+          "searchable_text": "Department: ENCROACHMENT. Service: Placing Building Materials On Public Roads Of Pune Municipal Corporation / Issuing License For Hill Construction / Renovating. Required documents: Building Commencement Certificate, Application With Detail Information In Departmental Format ( Form -D), Detailed Map Of Respective Location, Old License/Receipt For Renewal"
+        }
+      }
+    },
+    "Fire Brigade": {
+      "name": "Fire Brigade",
+      "service_count": 10,
+      "services": {
+        "Exhibition NOC With Fire Tender": {
+          "name": "Exhibition NOC With Fire Tender",
+          "document_count": 9,
+          "documents": [
+            "Sanctioned Drawing Map",
+            "“B” Form Of License Agency For The Fire Fighting System Made In The Building / Premises",
+            "Detail Of Arrangement For Fire Fighting Will Be Made At The Exhibition / Program Place",
+            "Sanctioned Drawing Map",
+            "Firm Estabilishment Proof",
+            "Request Letter Of Organizer Along With The Details Of Program / Exhibition",
+            "“B” Form Of License Agency For The Fire Fighting System Made In The Building / Premises",
+            "Detail Of Arrangement For Fire Fighting Will Be Made At The Exhibition / Program Place",
+            "Request Letter Of Organizer Along With The Details Of Program / Exhibition"
+          ],
+          "searchable_text": "Department: Fire Brigade. Service: Exhibition NOC With Fire Tender. Required documents: Sanctioned Drawing Map, “B” Form Of License Agency For The Fire Fighting System Made In The Building / Premises, Detail Of Arrangement For Fire Fighting Will Be Made At The Exhibition / Program Place, Sanctioned Drawing Map, Firm Estabilishment Proof, Request Letter Of Organizer Along With The Details Of Program / Exhibition, “B” Form Of License Agency For The Fire Fighting System Made In The Building / Premises, Detail Of Arrangement For Fire Fighting Will Be Made At The Exhibition / Program Place, Request Letter Of Organizer Along With The Details Of Program / Exhibition"
+        },
+        "NOC For Educational, Shopping Malls, Industry, Marriage/Party Halls": {
+          "name": "NOC For Educational, Shopping Malls, Industry, Marriage/Party Halls",
+          "document_count": 21,
+          "documents": [
+            "“A” / “B” Form Of License Agency For The Fire Fighting System Made In Building/Premises Of The Business",
+            "Request Letter From Owner Of The Business Along With The Details Of Business",
+            "“A” / “B” Form Of License Agency For The Fire Fighting System Made In Building/Premises Of The Business",
+            "Firm Estabilishment Proof",
+            "Photo Copy Of Refilling Of Fire Extinguishers, Self Attested.",
+            "No Objection Certificate For The Society Members Where The Business Is Situated (If Required)",
+            "Completion /Sanction Plan Certificate Of The Place /Building Where The Business Situated",
+            "Test",
+            "Photo Copy Of MSEDCL Bill ( Light Bill), Self Attested",
+            "Photo Copy Of Latest PMC Tax Receipt, Self Attested",
+            "Shop Act License, Self Attested.",
+            "Previous Fire NOC",
+            "Request Letter From Owner Of The Business Along With The Details Of Business",
+            "Photo Copy Of Refilling Of Fire Extinguishers, Self Attested.",
+            "No Objection Certificate For The Society Members Where The Business Is Situated (If Required)",
+            "Completion /Sanction Plan Certificate Of The Place /Building Where The Business Situated",
+            "Test",
+            "Photo Copy Of MSEDCL Bill ( Light Bill), Self Attested",
+            "Photo Copy Of Latest PMC Tax Receipt, Self Attested",
+            "Shop Act License, Self Attested.",
+            "Previous Fire NOC"
+          ],
+          "searchable_text": "Department: Fire Brigade. Service: NOC For Educational, Shopping Malls, Industry, Marriage/Party Halls. Required documents: “A” / “B” Form Of License Agency For The Fire Fighting System Made In Building/Premises Of The Business, Request Letter From Owner Of The Business Along With The Details Of Business, “A” / “B” Form Of License Agency For The Fire Fighting System Made In Building/Premises Of The Business, Firm Estabilishment Proof, Photo Copy Of Refilling Of Fire Extinguishers, Self Attested., No Objection Certificate For The Society Members Where The Business Is Situated (If Required), Completion /Sanction Plan Certificate Of The Place /Building Where The Business Situated, Test, Photo Copy Of MSEDCL Bill ( Light Bill), Self Attested, Photo Copy Of Latest PMC Tax Receipt, Self Attested, Shop Act License, Self Attested., Previous Fire NOC, Request Letter From Owner Of The Business Along With The Details Of Business, Photo Copy Of Refilling Of Fire Extinguishers, Self Attested., No Objection Certificate For The Society Members Where The Business Is Situated (If Required), Completion /Sanction Plan Certificate Of The Place /Building Where The Business Situated, Test, Photo Copy Of MSEDCL Bill ( Light Bill), Self Attested, Photo Copy Of Latest PMC Tax Receipt, Self Attested, Shop Act License, Self Attested., Previous Fire NOC"
+        },
+        "NOC For Fire Tender Requirement": {
+          "name": "NOC For Fire Tender Requirement",
+          "document_count": 7,
+          "documents": [
+            "Firm Estabilishment Proof",
+            "Detail Of Arrangement For Fire Fighting Will Be Made At The Exhibition / Program Place",
+            "Request Letter Of Organizer Along With The Details Of Program / Exhibition",
+            "“B” Form Of License Agency For The Fire Fighting System Made In The Building / Premises",
+            "Detail Of Arrangement For Fire Fighting Will Be Made At The Exhibition / Program Place",
+            "Request Letter Of Organizer Along With The Details Of Program / Exhibition",
+            "“B” Form Of License Agency For The Fire Fighting System Made In The Building / Premises"
+          ],
+          "searchable_text": "Department: Fire Brigade. Service: NOC For Fire Tender Requirement. Required documents: Firm Estabilishment Proof, Detail Of Arrangement For Fire Fighting Will Be Made At The Exhibition / Program Place, Request Letter Of Organizer Along With The Details Of Program / Exhibition, “B” Form Of License Agency For The Fire Fighting System Made In The Building / Premises, Detail Of Arrangement For Fire Fighting Will Be Made At The Exhibition / Program Place, Request Letter Of Organizer Along With The Details Of Program / Exhibition, “B” Form Of License Agency For The Fire Fighting System Made In The Building / Premises"
+        },
+        "NOC For Hospital / Clinic / Nursing Home": {
+          "name": "NOC For Hospital / Clinic / Nursing Home",
+          "document_count": 19,
+          "documents": [
+            "Shop Act License, Self Attested.",
+            "Previous Fire NOC",
+            "Shop Act License, Self Attested.",
+            "Receipt Of Water Tax For The Current Year",
+            "“A” / “B” Form Of License Agency For The Fire Fighting System Made In Building/Premises Of The Business",
+            "Photo Copy Of MSEDCL Bill ( Light Bill), Self Attested",
+            "Photo Copy Of Latest PMC Tax Receipt, Self Attested",
+            "Request Letter From Owner Of The Business Along With The Details Of Business",
+            "Photo Copy Of Refilling Of Fire Extinguishers, Self Attested.",
+            "No Objection Certificate For The Society Members Where The Business Is Situated (If Required)",
+            "Previous Fire NOC",
+            "Completion /Sanction Plan Certificate Of The Place /Building Where The Business Situated",
+            "“A” / “B” Form Of License Agency For The Fire Fighting System Made In Building/Premises Of The Business",
+            "Photo Copy Of MSEDCL Bill ( Light Bill), Self Attested",
+            "Photo Copy Of Latest PMC Tax Receipt, Self Attested",
+            "Request Letter From Owner Of The Business Along With The Details Of Business",
+            "Photo Copy Of Refilling Of Fire Extinguishers, Self Attested.",
+            "No Objection Certificate For The Society Members Where The Business Is Situated (If Required)",
+            "Completion /Sanction Plan Certificate Of The Place /Building Where The Business Situated"
+          ],
+          "searchable_text": "Department: Fire Brigade. Service: NOC For Hospital / Clinic / Nursing Home. Required documents: Shop Act License, Self Attested., Previous Fire NOC, Shop Act License, Self Attested., Receipt Of Water Tax For The Current Year, “A” / “B” Form Of License Agency For The Fire Fighting System Made In Building/Premises Of The Business, Photo Copy Of MSEDCL Bill ( Light Bill), Self Attested, Photo Copy Of Latest PMC Tax Receipt, Self Attested, Request Letter From Owner Of The Business Along With The Details Of Business, Photo Copy Of Refilling Of Fire Extinguishers, Self Attested., No Objection Certificate For The Society Members Where The Business Is Situated (If Required), Previous Fire NOC, Completion /Sanction Plan Certificate Of The Place /Building Where The Business Situated, “A” / “B” Form Of License Agency For The Fire Fighting System Made In Building/Premises Of The Business, Photo Copy Of MSEDCL Bill ( Light Bill), Self Attested, Photo Copy Of Latest PMC Tax Receipt, Self Attested, Request Letter From Owner Of The Business Along With The Details Of Business, Photo Copy Of Refilling Of Fire Extinguishers, Self Attested., No Objection Certificate For The Society Members Where The Business Is Situated (If Required), Completion /Sanction Plan Certificate Of The Place /Building Where The Business Situated"
+        },
+        "NOC For Hotels (No Star Hotels)": {
+          "name": "NOC For Hotels (No Star Hotels)",
+          "document_count": 19,
+          "documents": [
+            "Shop Act License, Self Attested.",
+            "Completion /Sanction Plan Certificate Of The Place /Building Where The Business Situated",
+            "Photo Copy Of Refilling Of Fire Extinguishers, Self Attested.",
+            "Request Letter From Owner Of The Business Along With The Details Of Business",
+            "Photo Copy Of Refilling Of Fire Extinguishers, Self Attested.",
+            "“A” / “B” Form Of License Agency For The Fire Fighting System Made In Building/Premises Of The Business",
+            "No Objection Certificate For The Society Members Where The Business Is Situated (If Required)",
+            "Previous Fire NOC",
+            "Photo Copy Of MSEDCL Bill ( Light Bill), Self Attested",
+            "Firm Estabilishment Proof",
+            "Photo Copy Of MSEDCL Bill ( Light Bill), Self Attested",
+            "Photo Copy Of Latest PMC Tax Receipt, Self Attested",
+            "Shop Act License, Self Attested.",
+            "“A” / “B” Form Of License Agency For The Fire Fighting System Made In Building/Premises Of The Business",
+            "No Objection Certificate For The Society Members Where The Business Is Situated (If Required)",
+            "Previous Fire NOC",
+            "Request Letter From Owner Of The Business Along With The Details Of Business",
+            "Photo Copy Of Latest PMC Tax Receipt, Self Attested",
+            "Completion /Sanction Plan Certificate Of The Place /Building Where The Business Situated"
+          ],
+          "searchable_text": "Department: Fire Brigade. Service: NOC For Hotels (No Star Hotels). Required documents: Shop Act License, Self Attested., Completion /Sanction Plan Certificate Of The Place /Building Where The Business Situated, Photo Copy Of Refilling Of Fire Extinguishers, Self Attested., Request Letter From Owner Of The Business Along With The Details Of Business, Photo Copy Of Refilling Of Fire Extinguishers, Self Attested., “A” / “B” Form Of License Agency For The Fire Fighting System Made In Building/Premises Of The Business, No Objection Certificate For The Society Members Where The Business Is Situated (If Required), Previous Fire NOC, Photo Copy Of MSEDCL Bill ( Light Bill), Self Attested, Firm Estabilishment Proof, Photo Copy Of MSEDCL Bill ( Light Bill), Self Attested, Photo Copy Of Latest PMC Tax Receipt, Self Attested, Shop Act License, Self Attested., “A” / “B” Form Of License Agency For The Fire Fighting System Made In Building/Premises Of The Business, No Objection Certificate For The Society Members Where The Business Is Situated (If Required), Previous Fire NOC, Request Letter From Owner Of The Business Along With The Details Of Business, Photo Copy Of Latest PMC Tax Receipt, Self Attested, Completion /Sanction Plan Certificate Of The Place /Building Where The Business Situated"
+        },
+        "NOC For Hotels (Star Hotels)": {
+          "name": "NOC For Hotels (Star Hotels)",
+          "document_count": 21,
+          "documents": [
+            "“A” / “B” Form Of License Agency For The Fire Fighting System Made In Building/Premises Of The Business",
+            "Firm Estabilishment Proof",
+            "Request Letter Of Organizer Along With The Details Of Program / Exhibition",
+            "Request Letter From Owner Of The Business Along With The Details Of Business",
+            "“A” / “B” Form Of License Agency For The Fire Fighting System Made In Building/Premises Of The Business",
+            "Photo Copy Of Refilling Of Fire Extinguishers, Self Attested.",
+            "No Objection Certificate For The Society Members Where The Business Is Situated (If Required)",
+            "Previous Fire NOC",
+            "Photo Copy Of MSEDCL Bill ( Light Bill), Self Attested",
+            "Photo Copy Of Latest PMC Tax Receipt, Self Attested",
+            "Shop Act License, Self Attested.",
+            "Completion /Sanction Plan Certificate Of The Place /Building Where The Business Situated",
+            "Completion /Sanction Plan Certificate Of The Place /Building Where The Business Situated",
+            "Request Letter Of Organizer Along With The Details Of Program / Exhibition",
+            "Shop Act License, Self Attested.",
+            "Photo Copy Of Latest PMC Tax Receipt, Self Attested",
+            "Photo Copy Of MSEDCL Bill ( Light Bill), Self Attested",
+            "Previous Fire NOC",
+            "No Objection Certificate For The Society Members Where The Business Is Situated (If Required)",
+            "Photo Copy Of Refilling Of Fire Extinguishers, Self Attested.",
+            "Request Letter From Owner Of The Business Along With The Details Of Business"
+          ],
+          "searchable_text": "Department: Fire Brigade. Service: NOC For Hotels (Star Hotels). Required documents: “A” / “B” Form Of License Agency For The Fire Fighting System Made In Building/Premises Of The Business, Firm Estabilishment Proof, Request Letter Of Organizer Along With The Details Of Program / Exhibition, Request Letter From Owner Of The Business Along With The Details Of Business, “A” / “B” Form Of License Agency For The Fire Fighting System Made In Building/Premises Of The Business, Photo Copy Of Refilling Of Fire Extinguishers, Self Attested., No Objection Certificate For The Society Members Where The Business Is Situated (If Required), Previous Fire NOC, Photo Copy Of MSEDCL Bill ( Light Bill), Self Attested, Photo Copy Of Latest PMC Tax Receipt, Self Attested, Shop Act License, Self Attested., Completion /Sanction Plan Certificate Of The Place /Building Where The Business Situated, Completion /Sanction Plan Certificate Of The Place /Building Where The Business Situated, Request Letter Of Organizer Along With The Details Of Program / Exhibition, Shop Act License, Self Attested., Photo Copy Of Latest PMC Tax Receipt, Self Attested, Photo Copy Of MSEDCL Bill ( Light Bill), Self Attested, Previous Fire NOC, No Objection Certificate For The Society Members Where The Business Is Situated (If Required), Photo Copy Of Refilling Of Fire Extinguishers, Self Attested., Request Letter From Owner Of The Business Along With The Details Of Business"
+        },
+        "NOC For Lodging Or Rooming Houses": {
+          "name": "NOC For Lodging Or Rooming Houses",
+          "document_count": 19,
+          "documents": [
+            "Completion /Sanction Plan Certificate Of The Place /Building Where The Business Situated",
+            "Photo Copy Of MSEDCL Bill ( Light Bill), Self Attested",
+            "Shop Act License, Self Attested.",
+            "Photo Copy Of Latest PMC Tax Receipt, Self Attested",
+            "Photo Copy Of Refilling Of Fire Extinguishers, Self Attested.",
+            "No Objection Certificate For The Society Members Where The Business Is Situated (If Required)",
+            "“A” / “B” Form Of License Agency For The Fire Fighting System Made In Building/Premises Of The Business",
+            "Completion /Sanction Plan Certificate Of The Place /Building Where The Business Situated",
+            "Request Letter From Owner Of The Business Along With The Details Of Business",
+            "Firm Estabilishment Proof",
+            "Photo Copy Of Latest PMC Tax Receipt, Self Attested",
+            "“A” / “B” Form Of License Agency For The Fire Fighting System Made In Building/Premises Of The Business",
+            "No Objection Certificate For The Society Members Where The Business Is Situated (If Required)",
+            "Previous Fire NOC",
+            "Photo Copy Of MSEDCL Bill ( Light Bill), Self Attested",
+            "Shop Act License, Self Attested.",
+            "Photo Copy Of Refilling Of Fire Extinguishers, Self Attested.",
+            "Previous Fire NOC",
+            "Request Letter From Owner Of The Business Along With The Details Of Business"
+          ],
+          "searchable_text": "Department: Fire Brigade. Service: NOC For Lodging Or Rooming Houses. Required documents: Completion /Sanction Plan Certificate Of The Place /Building Where The Business Situated, Photo Copy Of MSEDCL Bill ( Light Bill), Self Attested, Shop Act License, Self Attested., Photo Copy Of Latest PMC Tax Receipt, Self Attested, Photo Copy Of Refilling Of Fire Extinguishers, Self Attested., No Objection Certificate For The Society Members Where The Business Is Situated (If Required), “A” / “B” Form Of License Agency For The Fire Fighting System Made In Building/Premises Of The Business, Completion /Sanction Plan Certificate Of The Place /Building Where The Business Situated, Request Letter From Owner Of The Business Along With The Details Of Business, Firm Estabilishment Proof, Photo Copy Of Latest PMC Tax Receipt, Self Attested, “A” / “B” Form Of License Agency For The Fire Fighting System Made In Building/Premises Of The Business, No Objection Certificate For The Society Members Where The Business Is Situated (If Required), Previous Fire NOC, Photo Copy Of MSEDCL Bill ( Light Bill), Self Attested, Shop Act License, Self Attested., Photo Copy Of Refilling Of Fire Extinguishers, Self Attested., Previous Fire NOC, Request Letter From Owner Of The Business Along With The Details Of Business"
+        },
+        "NOC For LPG, CNG, Diesel - Petrol Filling Station": {
+          "name": "NOC For LPG, CNG, Diesel - Petrol Filling Station",
+          "document_count": 7,
+          "documents": [
+            "Approved Plan Of Filling Station By Explosive Dept. Govt. Of the India.",
+            "Firm Estabilishment Proof",
+            "Application Of The Owner / Company",
+            "Application Of The Owner / Company",
+            "Commencement Letter By Explosive Dept. Govt. Of The India.",
+            "Approved Plan Of Filling Station By Explosive Dept. Govt. Of the India.",
+            "Commencement Letter By Explosive Dept. Govt. Of The India."
+          ],
+          "searchable_text": "Department: Fire Brigade. Service: NOC For LPG, CNG, Diesel - Petrol Filling Station. Required documents: Approved Plan Of Filling Station By Explosive Dept. Govt. Of the India., Firm Estabilishment Proof, Application Of The Owner / Company, Application Of The Owner / Company, Commencement Letter By Explosive Dept. Govt. Of The India., Approved Plan Of Filling Station By Explosive Dept. Govt. Of the India., Commencement Letter By Explosive Dept. Govt. Of The India."
+        },
+        "NOC For LPG Reticulated System In Building": {
+          "name": "NOC For LPG Reticulated System In Building",
+          "document_count": 11,
+          "documents": [
+            "Approved Plan Of The Building - Layout, Building Plan",
+            "Proposed Drawing Of The Reticulated System",
+            "Approved Plan Of The Building - Layout, Building Plan",
+            "Proposed Drawing Of The Reticulated System",
+            "“A” / “B” Form Of License Agency For The Fire Fighting System Made In Building/Premises Of The Business",
+            "Completion Certificate Of The Building",
+            "“A” / “B” Form Of License Agency For The Fire Fighting System Made In Building/Premises Of The Business",
+            "Application Of The Developer / Society / Company",
+            "Receipt Of Water Tax For The Current Year",
+            "Completion Certificate Of The Building",
+            "Application Of The Developer / Society / Company"
+          ],
+          "searchable_text": "Department: Fire Brigade. Service: NOC For LPG Reticulated System In Building. Required documents: Approved Plan Of The Building - Layout, Building Plan, Proposed Drawing Of The Reticulated System, Approved Plan Of The Building - Layout, Building Plan, Proposed Drawing Of The Reticulated System, “A” / “B” Form Of License Agency For The Fire Fighting System Made In Building/Premises Of The Business, Completion Certificate Of The Building, “A” / “B” Form Of License Agency For The Fire Fighting System Made In Building/Premises Of The Business, Application Of The Developer / Society / Company, Receipt Of Water Tax For The Current Year, Completion Certificate Of The Building, Application Of The Developer / Society / Company"
+        },
+        "NOC For Organizing Exhibition/Program, Cultural Program , Pendol, Stage For Temporary Structure": {
+          "name": "NOC For Organizing Exhibition/Program, Cultural Program , Pendol, Stage For Temporary Structure",
+          "document_count": 10,
+          "documents": [
+            "“B” Form Of License Agency For The Fire Fighting System Made In The Building / Premises",
+            "Request Letter Of Organizer Along With The Details Of Program / Exhibition",
+            "Firm Estabilishment Proof",
+            "Application Form With Reason",
+            "Application Of The Owner / Company",
+            "Request Letter Of Organizer Along With The Details Of Program / Exhibition",
+            "Detail Of Arrangement For Fire Fighting Will Be Made At The Exhibition / Program Place",
+            "“B” Form Of License Agency For The Fire Fighting System Made In The Building / Premises",
+            "Application Of The Owner / Company",
+            "Detail Of Arrangement For Fire Fighting Will Be Made At The Exhibition / Program Place"
+          ],
+          "searchable_text": "Department: Fire Brigade. Service: NOC For Organizing Exhibition/Program, Cultural Program , Pendol, Stage For Temporary Structure. Required documents: “B” Form Of License Agency For The Fire Fighting System Made In The Building / Premises, Request Letter Of Organizer Along With The Details Of Program / Exhibition, Firm Estabilishment Proof, Application Form With Reason, Application Of The Owner / Company, Request Letter Of Organizer Along With The Details Of Program / Exhibition, Detail Of Arrangement For Fire Fighting Will Be Made At The Exhibition / Program Place, “B” Form Of License Agency For The Fire Fighting System Made In The Building / Premises, Application Of The Owner / Company, Detail Of Arrangement For Fire Fighting Will Be Made At The Exhibition / Program Place"
+        }
+      }
+    },
+    "Health": {
+      "name": "Health",
+      "service_count": 27,
+      "services": {
+        "Application For Registration/ Renewal Of Registration Under Section 5 Of The Bombay Nursing Home Registration Act, 1949, Under Rules 4 And 6 Duplicate License Copy": {
+          "name": "Application For Registration/ Renewal Of Registration Under Section 5 Of The Bombay Nursing Home Registration Act, 1949, Under Rules 4 And 6 Duplicate License Copy",
+          "document_count": 5,
+          "documents": [
+            "Original Certificate",
+            "No Dues Certificate",
+            "Registration Certificate",
+            "Application Form With Reason",
+            "Affidavit On 100Rs Stamp Paper"
+          ],
+          "searchable_text": "Department: Health. Service: Application For Registration/ Renewal Of Registration Under Section 5 Of The Bombay Nursing Home Registration Act, 1949, Under Rules 4 And 6 Duplicate License Copy. Required documents: Original Certificate, No Dues Certificate, Registration Certificate, Application Form With Reason, Affidavit On 100Rs Stamp Paper"
+        },
+        "Application For Registration/ Renewal Of Registration Under Section 5 Of The Bombay Nursing Home Registration Act, 1949, Under Rules 4 And 6 For Change In Number Of Partners On License": {
+          "name": "Application For Registration/ Renewal Of Registration Under Section 5 Of The Bombay Nursing Home Registration Act, 1949, Under Rules 4 And 6 For Change In Number Of Partners On License",
+          "document_count": 7,
+          "documents": [
+            "Original Certificate",
+            "Registration Certificate",
+            "Death Certificate",
+            "Affidavit",
+            "Photocopy Of License If The Business Is In The Form Of A Partnership / Company",
+            "Application Form With Reason",
+            "No Dues Certificate"
+          ],
+          "searchable_text": "Department: Health. Service: Application For Registration/ Renewal Of Registration Under Section 5 Of The Bombay Nursing Home Registration Act, 1949, Under Rules 4 And 6 For Change In Number Of Partners On License. Required documents: Original Certificate, Registration Certificate, Death Certificate, Affidavit, Photocopy Of License If The Business Is In The Form Of A Partnership / Company, Application Form With Reason, No Dues Certificate"
+        },
+        "Application For Registration/ Renewal Of Registration Under Section 5 Of The Bombay Nursing Home Registration Act, 1949, Under Rules 4 And 6 Partner Name Change On License": {
+          "name": "Application For Registration/ Renewal Of Registration Under Section 5 Of The Bombay Nursing Home Registration Act, 1949, Under Rules 4 And 6 Partner Name Change On License",
+          "document_count": 12,
+          "documents": [
+            "3 Years Of Experience Certificates Of Two Builders Or Architects(Architechts Only)",
+            "Purchase Letter",
+            "Affidavit On 100Rs Stamp Paper",
+            "Ration Card",
+            "If Licensee Is Dead Then Attested Copies Of Death Certificate",
+            "Registration Certificate",
+            "Original Certificate",
+            "No Dues Certificate",
+            "Application Form With Reason",
+            "If Proprietorship - Then Individual Application",
+            "Photocopy Of License If The Business Is In The Form Of A Partnership / Company",
+            "Doctors' Valid Registration From Concerned Medical Council & Educational Qualification"
+          ],
+          "searchable_text": "Department: Health. Service: Application For Registration/ Renewal Of Registration Under Section 5 Of The Bombay Nursing Home Registration Act, 1949, Under Rules 4 And 6 Partner Name Change On License. Required documents: 3 Years Of Experience Certificates Of Two Builders Or Architects(Architechts Only), Purchase Letter, Affidavit On 100Rs Stamp Paper, Ration Card, If Licensee Is Dead Then Attested Copies Of Death Certificate, Registration Certificate, Original Certificate, No Dues Certificate, Application Form With Reason, If Proprietorship - Then Individual Application, Photocopy Of License If The Business Is In The Form Of A Partnership / Company, Doctors' Valid Registration From Concerned Medical Council & Educational Qualification"
+        },
+        "Application For Registration/ Renewal Of Registration Under Section 5 Of The Bombay Nursing Home Registration Act, 1949, Under Rules 4 And 6 Regarding The Cancellation Of The License Issued": {
+          "name": "Application For Registration/ Renewal Of Registration Under Section 5 Of The Bombay Nursing Home Registration Act, 1949, Under Rules 4 And 6 Regarding The Cancellation Of The License Issued",
+          "document_count": 1,
+          "documents": [
+            "Original Certificate"
+          ],
+          "searchable_text": "Department: Health. Service: Application For Registration/ Renewal Of Registration Under Section 5 Of The Bombay Nursing Home Registration Act, 1949, Under Rules 4 And 6 Regarding The Cancellation Of The License Issued. Required documents: Original Certificate"
+        },
+        "Application For Registration/ Renewal Of Registration Under Section 5  Of The Bombay Nursing Home Registration Act, 1949, Under Rules 4 And 6 Regarding The Cancellation Of The License Issued": {
+          "name": "Application For Registration/ Renewal Of Registration Under Section 5  Of The Bombay Nursing Home Registration Act, 1949, Under Rules 4 And 6 Regarding The Cancellation Of The License Issued",
+          "document_count": 2,
+          "documents": [
+            "Application Form With Reason",
+            "No Dues Certificate"
+          ],
+          "searchable_text": "Department: Health. Service: Application For Registration/ Renewal Of Registration Under Section 5  Of The Bombay Nursing Home Registration Act, 1949, Under Rules 4 And 6 Regarding The Cancellation Of The License Issued. Required documents: Application Form With Reason, No Dues Certificate"
+        },
+        "H-10 License To Manufacture Ice Fruit And Ice": {
+          "name": "H-10 License To Manufacture Ice Fruit And Ice",
+          "document_count": 9,
+          "documents": [
+            "Receipt Of Payment Of Water Tax For Separate Water Connection With Meter",
+            "NOC of Building Department",
+            "Blue Print With Measurement Of Site With Plan / Map Of Business Place",
+            "Separate Tap Connection With Meter (Commercial) Water Bill Payment Receipt",
+            "If Non-Resident (Register Rent Agreement/ Owner NOC)",
+            "Receipt Of Payment Of Current Year Property Tax NOC Of Tax Collection And Taxation Department",
+            "If Business Is Under Galicha Vasti Nirmulan Then Related Dept NOC/Non Res Services Payment Receipt",
+            "Non Residential Services Payment Receipt",
+            "NOC Of Fire Brigade Department"
+          ],
+          "searchable_text": "Department: Health. Service: H-10 License To Manufacture Ice Fruit And Ice. Required documents: Receipt Of Payment Of Water Tax For Separate Water Connection With Meter, NOC of Building Department, Blue Print With Measurement Of Site With Plan / Map Of Business Place, Separate Tap Connection With Meter (Commercial) Water Bill Payment Receipt, If Non-Resident (Register Rent Agreement/ Owner NOC), Receipt Of Payment Of Current Year Property Tax NOC Of Tax Collection And Taxation Department, If Business Is Under Galicha Vasti Nirmulan Then Related Dept NOC/Non Res Services Payment Receipt, Non Residential Services Payment Receipt, NOC Of Fire Brigade Department"
+        },
+        "H-11 Dog License": {
+          "name": "H-11 Dog License",
+          "document_count": 7,
+          "documents": [
+            "Pet Owner Aadhar Card",
+            "Address Proof(Self Owned/Rental/Leased )",
+            "Pet Image 1: Face",
+            "Pet Image 3 :Left Side",
+            "Pet Image 2: Right Side",
+            "Certificate Of Last Anti-Rabies Vaccination",
+            "NOC Of Landlord/Lease (If Rented Or Leased)"
+          ],
+          "searchable_text": "Department: Health. Service: H-11 Dog License. Required documents: Pet Owner Aadhar Card, Address Proof(Self Owned/Rental/Leased ), Pet Image 1: Face, Pet Image 3 :Left Side, Pet Image 2: Right Side, Certificate Of Last Anti-Rabies Vaccination, NOC Of Landlord/Lease (If Rented Or Leased)"
+        },
+        "H-12 License For Animal Skin Selling And Storage": {
+          "name": "H-12 License For Animal Skin Selling And Storage",
+          "document_count": 12,
+          "documents": [
+            "If Business Is Under Galicha Vasti Nirmulan Then Related Dept NOC/Non Res Services Payment Receipt",
+            "Blue Print With Measurement Of Site With Plan / Map Of Business Place",
+            "Receipt Of Payment Of Current Year Property Tax NOC Of Tax Collection And Taxation Department",
+            "If Non-Resident (Register Rent Agreement/ Owner NOC)",
+            "NOC of Building Department",
+            "Non Residential Services Payment Receipt",
+            "Receipt Of Payment Of Current Year Property Tax NOC Of Tax Collection And Taxation Department",
+            "Receipt Of Payment Of Water Tax For Separate Water Connection With Meter",
+            "If Business Is Under Galicha Vasti Nirmulan Then Related Dept NOC/Non Res Services Payment Receipt",
+            "Receipt Of Payment Of Water Tax For Separate Water Connection With Meter",
+            "Blue Print With Measurement Of Site With Plan / Map Of Business Place",
+            "No Objection Certificate From Construction Department"
+          ],
+          "searchable_text": "Department: Health. Service: H-12 License For Animal Skin Selling And Storage. Required documents: If Business Is Under Galicha Vasti Nirmulan Then Related Dept NOC/Non Res Services Payment Receipt, Blue Print With Measurement Of Site With Plan / Map Of Business Place, Receipt Of Payment Of Current Year Property Tax NOC Of Tax Collection And Taxation Department, If Non-Resident (Register Rent Agreement/ Owner NOC), NOC of Building Department, Non Residential Services Payment Receipt, Receipt Of Payment Of Current Year Property Tax NOC Of Tax Collection And Taxation Department, Receipt Of Payment Of Water Tax For Separate Water Connection With Meter, If Business Is Under Galicha Vasti Nirmulan Then Related Dept NOC/Non Res Services Payment Receipt, Receipt Of Payment Of Water Tax For Separate Water Connection With Meter, Blue Print With Measurement Of Site With Plan / Map Of Business Place, No Objection Certificate From Construction Department"
+        },
+        "H-13 Renewal Of Dog/ Cat License": {
+          "name": "H-13 Renewal Of Dog/ Cat License",
+          "document_count": 9,
+          "documents": [
+            "Certificate Of Last Anti-Rabies Vaccination",
+            "Pet Image 3 :Left Side",
+            "Pet Image 2: Right Side",
+            "Pet Image 1: Face",
+            "Pet Owner Aadhar Card",
+            "NOC Of Landlord/Lease (If Rented Or Leased)",
+            "Address Proof(Self Owned/Rental/Leased )",
+            "Documents Related To Proof Of The Place",
+            "Original License Book"
+          ],
+          "searchable_text": "Department: Health. Service: H-13 Renewal Of Dog/ Cat License. Required documents: Certificate Of Last Anti-Rabies Vaccination, Pet Image 3 :Left Side, Pet Image 2: Right Side, Pet Image 1: Face, Pet Owner Aadhar Card, NOC Of Landlord/Lease (If Rented Or Leased), Address Proof(Self Owned/Rental/Leased ), Documents Related To Proof Of The Place, Original License Book"
+        },
+        "H-15 Application Of Registration Of Nursing Homes": {
+          "name": "H-15 Application Of Registration Of Nursing Homes",
+          "document_count": 14,
+          "documents": [
+            "If The Business Is In The Form Of A Company Or Partnership, A Copy Of The Registered Partnership, In Case Of A Company, A Copy Of The Articles Of Association Of The Company / A Copy Of The Registration Certificate Of The Office Of The Charity Commissioner, (...)",
+            "Photocopy Of Nursing Home Registration Certificate",
+            "Biomedical No Dues Certificate",
+            "Educational Certificates Of Nursing Cadre (Nurse With Qualification As Auxiliary Nursing Midwifery Or General Nursing Midwifery Is Mandatory) Copies Of Updated Registration Certificates Of Nurses Registered With Maharashtra Nursing Council",
+            "Receipt Of Payment Of Water Tax For Separate Water Connection With Meter",
+            "City Family Welfare Office, Pune M.N.P. Family Planning Surgery Letter From (If Maternity Bed)",
+            "Copy Of Registered Tenancy Agreement If The Place Of Business Is On Tenancy Agreement.",
+            "Receipt Of Income For The Current Year/Tax Collection And Taxation NOC Of Division",
+            "Photocopies Of The Board Displaying The Toll Free Number Of Grievance Redressal Room In The Facade Of The Hospital",
+            "Medical Practitioners, Degree/Graduate Certificates of Medical Education, Degree/Graduate Certificates of Educational Enhancement, Certificates of Enhanced Educational Qualification Appointment Letters And Their Own Letter Of Acceptance Of Appointment In C (...)",
+            "Updated Registration Certificate Registered With Maharashtra Pollution Control Board",
+            "Photocopies Of The Boards Displayed In The Facade Of The Hospital Showing The Tariff Of Treatment Provided In The Hospital And The Code Of Patient Rights",
+            "NOC Of Fire Brigade Department",
+            "Updated Registration Certificates Of The Medical Practitioner Registered With Maharashtra Medical Council And Concerned Medical Councils Of Maharashtra State"
+          ],
+          "searchable_text": "Department: Health. Service: H-15 Application Of Registration Of Nursing Homes. Required documents: If The Business Is In The Form Of A Company Or Partnership, A Copy Of The Registered Partnership, In Case Of A Company, A Copy Of The Articles Of Association Of The Company / A Copy Of The Registration Certificate Of The Office Of The Charity Commissioner, (...), Photocopy Of Nursing Home Registration Certificate, Biomedical No Dues Certificate, Educational Certificates Of Nursing Cadre (Nurse With Qualification As Auxiliary Nursing Midwifery Or General Nursing Midwifery Is Mandatory) Copies Of Updated Registration Certificates Of Nurses Registered With Maharashtra Nursing Council, Receipt Of Payment Of Water Tax For Separate Water Connection With Meter, City Family Welfare Office, Pune M.N.P. Family Planning Surgery Letter From (If Maternity Bed), Copy Of Registered Tenancy Agreement If The Place Of Business Is On Tenancy Agreement., Receipt Of Income For The Current Year/Tax Collection And Taxation NOC Of Division, Photocopies Of The Board Displaying The Toll Free Number Of Grievance Redressal Room In The Facade Of The Hospital, Medical Practitioners, Degree/Graduate Certificates of Medical Education, Degree/Graduate Certificates of Educational Enhancement, Certificates of Enhanced Educational Qualification Appointment Letters And Their Own Letter Of Acceptance Of Appointment In C (...), Updated Registration Certificate Registered With Maharashtra Pollution Control Board, Photocopies Of The Boards Displayed In The Facade Of The Hospital Showing The Tariff Of Treatment Provided In The Hospital And The Code Of Patient Rights, NOC Of Fire Brigade Department, Updated Registration Certificates Of The Medical Practitioner Registered With Maharashtra Medical Council And Concerned Medical Councils Of Maharashtra State"
+        },
+        "H-16 Cat Keeping License": {
+          "name": "H-16 Cat Keeping License",
+          "document_count": 7,
+          "documents": [
+            "Pet Image 3 :Left Side",
+            "Address Proof(Self Owned/Rental/Leased )",
+            "NOC Of Landlord/Lease (If Rented Or Leased)",
+            "Certificate Of Last Anti-Rabies Vaccination",
+            "Pet Image 2: Right Side",
+            "Pet Owner Aadhar Card",
+            "Pet Image 1: Face"
+          ],
+          "searchable_text": "Department: Health. Service: H-16 Cat Keeping License. Required documents: Pet Image 3 :Left Side, Address Proof(Self Owned/Rental/Leased ), NOC Of Landlord/Lease (If Rented Or Leased), Certificate Of Last Anti-Rabies Vaccination, Pet Image 2: Right Side, Pet Owner Aadhar Card, Pet Image 1: Face"
+        },
+        "H-3 Lodging House License": {
+          "name": "H-3 Lodging House License",
+          "document_count": 13,
+          "documents": [
+            "Company MOU/Partnership (Aadhar Card/Property Tax Receipt)",
+            "Applicant Identification Proof (Aadhaar Card/PAN Card/Driving License)",
+            "Receipt Of Payment Of Water Tax For Separate Water Connection With Meter",
+            "Photo Of Condom Wending Machine",
+            "NOC Of Fire Brigade Department",
+            "Copy Of Partnership Registration(If Partner)",
+            "Map Of Business Place 3 Blue Print With Measurement Of Site And Plan",
+            "Smoking Zone Photo (1 Smoking Zone For 30 Rooms)",
+            "Receipt Of Payment Of Current Year Property Tax / NOC Of Tax Collection And Taxation Department",
+            "Occupancy Letter Of Business From Construction Department",
+            "Approved Map Of Construction Department",
+            "Copy Of Registered Tenancy Agreement If Place Of Business Is On Tenancy And Owner NOC(If Rented)",
+            "Applicant Address Proof(Aadhaar Card/Property Tax Receipt)"
+          ],
+          "searchable_text": "Department: Health. Service: H-3 Lodging House License. Required documents: Company MOU/Partnership (Aadhar Card/Property Tax Receipt), Applicant Identification Proof (Aadhaar Card/PAN Card/Driving License), Receipt Of Payment Of Water Tax For Separate Water Connection With Meter, Photo Of Condom Wending Machine, NOC Of Fire Brigade Department, Copy Of Partnership Registration(If Partner), Map Of Business Place 3 Blue Print With Measurement Of Site And Plan, Smoking Zone Photo (1 Smoking Zone For 30 Rooms), Receipt Of Payment Of Current Year Property Tax / NOC Of Tax Collection And Taxation Department, Occupancy Letter Of Business From Construction Department, Approved Map Of Construction Department, Copy Of Registered Tenancy Agreement If Place Of Business Is On Tenancy And Owner NOC(If Rented), Applicant Address Proof(Aadhaar Card/Property Tax Receipt)"
+        },
+        "H-4 Marriage/Banquet Hall License": {
+          "name": "H-4 Marriage/Banquet Hall License",
+          "document_count": 16,
+          "documents": [
+            "If Business Is Under Galicha Vasti Nirmulan Then Related Dept NOC/Non Res Services Payment Receipt",
+            "Map Of Business Place 3 Blue Print With Measurement Of Site And Plan",
+            "Receipt Of Payment Of Water Tax For Separate Water Connection With Meter",
+            "Applicant Address Proof(Aadhaar Card/Property Tax Receipt)",
+            "Applicant Identification Proof (Aadhaar Card/PAN Card/Driving License)",
+            "Map Of Business Place 3 Blue Print With Measurement Of Site And Plan",
+            "Receipt Of Payment Of Current Year Property Tax / NOC Of Tax Collection And Taxation Department",
+            "NOC Of Fire Brigade Department",
+            "Receipt Of Payment Of Water Tax For Separate Water Connection With Meter",
+            "NOC of Building Department",
+            "Rent Agreement & Non-Objectionable Letter Of Owner(If Property Is Rented)",
+            "Applicant Address Proof(Aadhaar Card/Property Tax Receipt)",
+            "Applicant Identification Proof (Aadhaar Card/PAN Card/Driving License)",
+            "NOC Of Fire Brigade Department",
+            "Bhogvata Patra(Occupancy Certificate)",
+            "Company MOU/Partnership (Aadhar Card/Property Tax Receipt)"
+          ],
+          "searchable_text": "Department: Health. Service: H-4 Marriage/Banquet Hall License. Required documents: If Business Is Under Galicha Vasti Nirmulan Then Related Dept NOC/Non Res Services Payment Receipt, Map Of Business Place 3 Blue Print With Measurement Of Site And Plan, Receipt Of Payment Of Water Tax For Separate Water Connection With Meter, Applicant Address Proof(Aadhaar Card/Property Tax Receipt), Applicant Identification Proof (Aadhaar Card/PAN Card/Driving License), Map Of Business Place 3 Blue Print With Measurement Of Site And Plan, Receipt Of Payment Of Current Year Property Tax / NOC Of Tax Collection And Taxation Department, NOC Of Fire Brigade Department, Receipt Of Payment Of Water Tax For Separate Water Connection With Meter, NOC of Building Department, Rent Agreement & Non-Objectionable Letter Of Owner(If Property Is Rented), Applicant Address Proof(Aadhaar Card/Property Tax Receipt), Applicant Identification Proof (Aadhaar Card/PAN Card/Driving License), NOC Of Fire Brigade Department, Bhogvata Patra(Occupancy Certificate), Company MOU/Partnership (Aadhar Card/Property Tax Receipt)"
+        },
+        "H-5 Salon/Beauty Parlor License": {
+          "name": "H-5 Salon/Beauty Parlor License",
+          "document_count": 14,
+          "documents": [
+            "Beauty Parlour Course Completion Certificate (For Beauty Parlour)",
+            "Map Of Business Place 3 Blue Print With Measurement Of Site And Plan",
+            "Applicant Address Proof(Aadhaar Card/Property Tax Receipt)",
+            "Applicant Identification Proof (Aadhaar Card/PAN Card/Driving License)",
+            "Map Of Business Place 3 Blue Print With Measurement Of Site And Plan",
+            "Applicant Address Proof(Aadhaar Card/Property Tax Receipt)",
+            "If Business Is Under Galicha Vasti Nirmulan Then Related Department NOC",
+            "Receipt Of Non-Resident Service Charges",
+            "Applicant Identification Proof (Aadhaar Card/PAN Card/Driving License)",
+            "Receipt Of Payment Of Current Year Property Tax / NOC Of Tax Collection And Taxation Department",
+            "Company MOU/Partnership (Aadhar Card/Property Tax Receipt)",
+            "Bhogvata Patra(Occupancy Certificate)",
+            "Beauty Parlour Course Completion Certificate (For Beauty Parlour)",
+            "If Non-Resident (Register Rent Agreement/ Owner NOC)"
+          ],
+          "searchable_text": "Department: Health. Service: H-5 Salon/Beauty Parlor License. Required documents: Beauty Parlour Course Completion Certificate (For Beauty Parlour), Map Of Business Place 3 Blue Print With Measurement Of Site And Plan, Applicant Address Proof(Aadhaar Card/Property Tax Receipt), Applicant Identification Proof (Aadhaar Card/PAN Card/Driving License), Map Of Business Place 3 Blue Print With Measurement Of Site And Plan, Applicant Address Proof(Aadhaar Card/Property Tax Receipt), If Business Is Under Galicha Vasti Nirmulan Then Related Department NOC, Receipt Of Non-Resident Service Charges, Applicant Identification Proof (Aadhaar Card/PAN Card/Driving License), Receipt Of Payment Of Current Year Property Tax / NOC Of Tax Collection And Taxation Department, Company MOU/Partnership (Aadhar Card/Property Tax Receipt), Bhogvata Patra(Occupancy Certificate), Beauty Parlour Course Completion Certificate (For Beauty Parlour), If Non-Resident (Register Rent Agreement/ Owner NOC)"
+        },
+        "H-6 Egg Sale/ Poultry License": {
+          "name": "H-6 Egg Sale/ Poultry License",
+          "document_count": 11,
+          "documents": [
+            "Printed Application In Favour Of Health Officer, Pune Municipal Corporation.",
+            "If Business Is Under Galicha Vasti Nirmulan Then Related Dept NOC/Non Res Services Payment Receipt",
+            "Bhogvat Letter",
+            "Rent / Rental Agreement (If Occupancy Space Is Rented) / Non-Objectionable Letter Of Original Owner",
+            "Business Space Maps With 3 Blue Print Sites Plans",
+            "Receipt Of Payment Of Water Tax For Separate Water Connection With Meter (Only For Poultry)",
+            "Receipt Of Payment Of Current Year Property Tax NOC Of Tax Collection And Taxation Department",
+            "Receipt Of Payment Of Current Year Property Tax NOC Of Tax Collection And Taxation Department",
+            "Receipt Of Payment Of Water Tax For Separate Water Connection With Meter",
+            "Map Of Business Place",
+            "Blue Print With Measurement Of Site With Plan / Map Of Business Place"
+          ],
+          "searchable_text": "Department: Health. Service: H-6 Egg Sale/ Poultry License. Required documents: Printed Application In Favour Of Health Officer, Pune Municipal Corporation., If Business Is Under Galicha Vasti Nirmulan Then Related Dept NOC/Non Res Services Payment Receipt, Bhogvat Letter, Rent / Rental Agreement (If Occupancy Space Is Rented) / Non-Objectionable Letter Of Original Owner, Business Space Maps With 3 Blue Print Sites Plans, Receipt Of Payment Of Water Tax For Separate Water Connection With Meter (Only For Poultry), Receipt Of Payment Of Current Year Property Tax NOC Of Tax Collection And Taxation Department, Receipt Of Payment Of Current Year Property Tax NOC Of Tax Collection And Taxation Department, Receipt Of Payment Of Water Tax For Separate Water Connection With Meter, Map Of Business Place, Blue Print With Measurement Of Site With Plan / Map Of Business Place"
+        },
+        "H-7 Panpatti Shop License Sale": {
+          "name": "H-7 Panpatti Shop License Sale",
+          "document_count": 6,
+          "documents": [
+            "Map Of Business Place 3 Blue Print With Measurement Of Site And Plan",
+            "Receipt Of Payment Of Fee From Encroachment Department In Case Of Stall In Public Space",
+            "Ownership Consent In Case Of Private Premises",
+            "If Business Is Under Galicha Vasti Nirmulan Then Related Dept NOC/ Non Residential Services Payment Receipt",
+            "Copy Of Registered Tenancy Agreement If Place Of Business Is On Tenancy & Owner NOC (If Rented)",
+            "Receipt Of Payment Of Current Year Property Tax / NOC Of Tax Collection And Taxation Department"
+          ],
+          "searchable_text": "Department: Health. Service: H-7 Panpatti Shop License Sale. Required documents: Map Of Business Place 3 Blue Print With Measurement Of Site And Plan, Receipt Of Payment Of Fee From Encroachment Department In Case Of Stall In Public Space, Ownership Consent In Case Of Private Premises, If Business Is Under Galicha Vasti Nirmulan Then Related Dept NOC/ Non Residential Services Payment Receipt, Copy Of Registered Tenancy Agreement If Place Of Business Is On Tenancy & Owner NOC (If Rented), Receipt Of Payment Of Current Year Property Tax / NOC Of Tax Collection And Taxation Department"
+        },
+        "H-8 License Of Kiln For Roasting Grain (Phutan Etc.)": {
+          "name": "H-8 License Of Kiln For Roasting Grain (Phutan Etc.)",
+          "document_count": 10,
+          "documents": [
+            "Registered Rent Agreement & NOC Of Owner",
+            "Map Of Business Place 3 Blue Print With Measurement Of Site And Plan",
+            "If Business Is Under Galicha Vasti Nirmulan Then Related Dept NOC/Non Res Services Payment Receipt",
+            "NOC Of Fire Brigade Department",
+            "Map Of Business Place 3 Blue Print With Measurement Of Site And Plan",
+            "NOC Of Fire Brigade Department",
+            "Registered Rent Agreement & NOC Of Owner",
+            "NOC Of Building Dept/Completion Certificate",
+            "If Business Is Under Galicha Vasti Nirmulan Then Related Dept NOC/Non Res Services Payment Receipt",
+            "Registered Rent Agreement & NOC Of Owner"
+          ],
+          "searchable_text": "Department: Health. Service: H-8 License Of Kiln For Roasting Grain (Phutan Etc.). Required documents: Registered Rent Agreement & NOC Of Owner, Map Of Business Place 3 Blue Print With Measurement Of Site And Plan, If Business Is Under Galicha Vasti Nirmulan Then Related Dept NOC/Non Res Services Payment Receipt, NOC Of Fire Brigade Department, Map Of Business Place 3 Blue Print With Measurement Of Site And Plan, NOC Of Fire Brigade Department, Registered Rent Agreement & NOC Of Owner, NOC Of Building Dept/Completion Certificate, If Business Is Under Galicha Vasti Nirmulan Then Related Dept NOC/Non Res Services Payment Receipt, Registered Rent Agreement & NOC Of Owner"
+        },
+        "H-9 Sugarcane Juice Shop License": {
+          "name": "H-9 Sugarcane Juice Shop License",
+          "document_count": 7,
+          "documents": [
+            "If Business Is Under Galicha Vasti Nirmulan Then Related Dept NOC/Non Res Services Payment Receipt",
+            "Registered Rent Agreement & NOC Of Owner",
+            "Business License Of Ras Gurhal",
+            "Blue Print With Measurement Of Site With Plan / Map Of Business Place",
+            "Receipt Of Payment Of Water Tax For Separate Water Connection With Meter",
+            "Receipt Of Payment Of Current Year Property Tax NOC Of Tax Collection And Taxation Department",
+            "Non Residential Services Payment Receipt"
+          ],
+          "searchable_text": "Department: Health. Service: H-9 Sugarcane Juice Shop License. Required documents: If Business Is Under Galicha Vasti Nirmulan Then Related Dept NOC/Non Res Services Payment Receipt, Registered Rent Agreement & NOC Of Owner, Business License Of Ras Gurhal, Blue Print With Measurement Of Site With Plan / Map Of Business Place, Receipt Of Payment Of Water Tax For Separate Water Connection With Meter, Receipt Of Payment Of Current Year Property Tax NOC Of Tax Collection And Taxation Department, Non Residential Services Payment Receipt"
+        },
+        "Marriage Hall, Lodging, Ice Fruit - Ice, Grain Kiln, Salon/Beauty Parlour,Panpatti, Sale Of Eggs/Poultry, Skin-Bones, Rasgu-Hal, Animals For Feeding Regarding The Cancellation Of The License Issued": {
+          "name": "Marriage Hall, Lodging, Ice Fruit - Ice, Grain Kiln, Salon/Beauty Parlour,Panpatti, Sale Of Eggs/Poultry, Skin-Bones, Rasgu-Hal, Animals For Feeding Regarding The Cancellation Of The License Issued",
+          "document_count": 3,
+          "documents": [
+            "Original Certificate",
+            "Application Form With Reason",
+            "No Dues Certificate"
+          ],
+          "searchable_text": "Department: Health. Service: Marriage Hall, Lodging, Ice Fruit - Ice, Grain Kiln, Salon/Beauty Parlour,Panpatti, Sale Of Eggs/Poultry, Skin-Bones, Rasgu-Hal, Animals For Feeding Regarding The Cancellation Of The License Issued. Required documents: Original Certificate, Application Form With Reason, No Dues Certificate"
+        },
+        "Obtaining A New License (Beef, Pork, Mutton, Chicken, Fish)": {
+          "name": "Obtaining A New License (Beef, Pork, Mutton, Chicken, Fish)",
+          "document_count": 12,
+          "documents": [
+            "Blue Print With Measurement Of Site With Plan / Map Of Business Place",
+            "Printed Application In Favour Of Health Officer, Pune Municipal Corporation.",
+            "Property Tax NOC",
+            "NOC  Of Construction Department",
+            "Receipt Of Income For The Current Year/Tax Collection And Taxation NOC Of Division",
+            "Receipt Of Payment Of Water Tax For Separate Water Connection With Meter",
+            "Shop Photograph",
+            "Aadhaar Card",
+            "In Case Of Society, Certificate Of Nomination Of Society",
+            "Consent Letter / Agreement / Certificate Of Refusal From Owner Of Premises",
+            "Frozen Chicken - Permit No. Of Skyscraper Department",
+            "Proof Of Land Ownership / And Receipt Of Payment Of Property Tax"
+          ],
+          "searchable_text": "Department: Health. Service: Obtaining A New License (Beef, Pork, Mutton, Chicken, Fish). Required documents: Blue Print With Measurement Of Site With Plan / Map Of Business Place, Printed Application In Favour Of Health Officer, Pune Municipal Corporation., Property Tax NOC, NOC  Of Construction Department, Receipt Of Income For The Current Year/Tax Collection And Taxation NOC Of Division, Receipt Of Payment Of Water Tax For Separate Water Connection With Meter, Shop Photograph, Aadhaar Card, In Case Of Society, Certificate Of Nomination Of Society, Consent Letter / Agreement / Certificate Of Refusal From Owner Of Premises, Frozen Chicken - Permit No. Of Skyscraper Department, Proof Of Land Ownership / And Receipt Of Payment Of Property Tax"
+        },
+        "Regarding Change Of Name Of Licensee/Partner On License Issued For Mangal Office, Lodging, Ice Fruit - Ice, Grain Kiln, Salon/Beauty Parlour, Panpatti, Egg Sale / Poultry, Skin-Bone, Rasgu-Hal, Animal Husbandry": {
+          "name": "Regarding Change Of Name Of Licensee/Partner On License Issued For Mangal Office, Lodging, Ice Fruit - Ice, Grain Kiln, Salon/Beauty Parlour, Panpatti, Egg Sale / Poultry, Skin-Bone, Rasgu-Hal, Animal Husbandry",
+          "document_count": 5,
+          "documents": [
+            "Copy Of Registered Tenancy Agreement If Place Of Business Is On Tenancy & Owner NOC (If Rented)",
+            "Copy Of Registered Tenancy Agreement If Place Of Business Is On Tenancy And Owner NOC(If Rented)",
+            "Applicant's Nominee Address Proof (Aadhaar Card/Property Tax Payment Receipt)",
+            "No Dues Certificate",
+            "If Business Is Under Galicha Vasti Nirmulan Then Related Dept NOC/ Non Residential Services Payment Receipt"
+          ],
+          "searchable_text": "Department: Health. Service: Regarding Change Of Name Of Licensee/Partner On License Issued For Mangal Office, Lodging, Ice Fruit - Ice, Grain Kiln, Salon/Beauty Parlour, Panpatti, Egg Sale / Poultry, Skin-Bone, Rasgu-Hal, Animal Husbandry. Required documents: Copy Of Registered Tenancy Agreement If Place Of Business Is On Tenancy & Owner NOC (If Rented), Copy Of Registered Tenancy Agreement If Place Of Business Is On Tenancy And Owner NOC(If Rented), Applicant's Nominee Address Proof (Aadhaar Card/Property Tax Payment Receipt), No Dues Certificate, If Business Is Under Galicha Vasti Nirmulan Then Related Dept NOC/ Non Residential Services Payment Receipt"
+        },
+        "Regarding Getting Second Copy Of License Issued For Mangal Office, Lodging, Ice Fruit - Ice, Grain Kiln, Salon/Beauty Parlour, Panpatti, Egg Sale / Poultry, Skin-Bone, Sugarcane Juice Shop License, Animal Husbandry": {
+          "name": "Regarding Getting Second Copy Of License Issued For Mangal Office, Lodging, Ice Fruit - Ice, Grain Kiln, Salon/Beauty Parlour, Panpatti, Egg Sale / Poultry, Skin-Bone, Sugarcane Juice Shop License, Animal Husbandry",
+          "document_count": 4,
+          "documents": [
+            "No Dues Certificate",
+            "Original Certificate",
+            "Affidavit On 100Rs Stamp Paper",
+            "Application Form With Reason"
+          ],
+          "searchable_text": "Department: Health. Service: Regarding Getting Second Copy Of License Issued For Mangal Office, Lodging, Ice Fruit - Ice, Grain Kiln, Salon/Beauty Parlour, Panpatti, Egg Sale / Poultry, Skin-Bone, Sugarcane Juice Shop License, Animal Husbandry. Required documents: No Dues Certificate, Original Certificate, Affidavit On 100Rs Stamp Paper, Application Form With Reason"
+        },
+        "Regarding The Change In The Number Of Shares In License Issued For Mangal Office, Lodging, Ice Fruit-Ice, Granary, Salon/Beauty Parlour, Panpatti, Sale Of Eggs / Poultry, Skin-Bones, Sugarcane Juice Shop License, Animal Husbandry": {
+          "name": "Regarding The Change In The Number Of Shares In License Issued For Mangal Office, Lodging, Ice Fruit-Ice, Granary, Salon/Beauty Parlour, Panpatti, Sale Of Eggs / Poultry, Skin-Bones, Sugarcane Juice Shop License, Animal Husbandry",
+          "document_count": 3,
+          "documents": [
+            "Application",
+            "Affidavit",
+            "Original Certificate"
+          ],
+          "searchable_text": "Department: Health. Service: Regarding The Change In The Number Of Shares In License Issued For Mangal Office, Lodging, Ice Fruit-Ice, Granary, Salon/Beauty Parlour, Panpatti, Sale Of Eggs / Poultry, Skin-Bones, Sugarcane Juice Shop License, Animal Husbandry. Required documents: Application, Affidavit, Original Certificate"
+        },
+        "Regarding Transfer/Handover Of License Granted For Mangal Office, Lodging, Ice Fruit-Ice, Granary, Salon/Beauty Parlour, Panpatti, Egg Sale / Poultry, Skin-Bone, Sugarcane Juice Shop License, Animal Husbandry": {
+          "name": "Regarding Transfer/Handover Of License Granted For Mangal Office, Lodging, Ice Fruit-Ice, Granary, Salon/Beauty Parlour, Panpatti, Egg Sale / Poultry, Skin-Bone, Sugarcane Juice Shop License, Animal Husbandry",
+          "document_count": 2,
+          "documents": [
+            "No Dues Certificate",
+            "Application Form With Reason"
+          ],
+          "searchable_text": "Department: Health. Service: Regarding Transfer/Handover Of License Granted For Mangal Office, Lodging, Ice Fruit-Ice, Granary, Salon/Beauty Parlour, Panpatti, Egg Sale / Poultry, Skin-Bone, Sugarcane Juice Shop License, Animal Husbandry. Required documents: No Dues Certificate, Application Form With Reason"
+        },
+        "Renewal For License Of Application For Registration/ Renewal Of Registration Under Section 5 Of The Bombay Nursing Home Registration Act, 1949, Under Rules 4 And 6": {
+          "name": "Renewal For License Of Application For Registration/ Renewal Of Registration Under Section 5 Of The Bombay Nursing Home Registration Act, 1949, Under Rules 4 And 6",
+          "document_count": 13,
+          "documents": [
+            "NOC Of Fire Brigade Department",
+            "Updated Registration Certificate Registered With Maharashtra Pollution Control Board",
+            "Updated Registration Certificates Of The Medical Practitioner Registered With Maharashtra Medical Council And Concerned Medical Councils Of Maharashtra State",
+            "Educational Certificates Of Nursing Cadre (Nurse With Qualification As Auxiliary Nursing Midwifery Or General Nursing Midwifery Is Mandatory) Copies Of Updated Registration Certificates Of Nurses Registered With Maharashtra Nursing Council",
+            "Receipt Of Payment Of Water Tax For Separate Water Connection With Meter",
+            "Medical Practitioners, Degree/Graduate Certificates of Medical Education, Degree/Graduate Certificates of Educational Enhancement, Certificates of Enhanced Educational Qualification Appointment Letters And Their Own Letter Of Acceptance Of Appointment In C (...)",
+            "Receipt Of Income For The Current Year/Tax Collection And Taxation NOC Of Division",
+            "Photocopy Of Nursing Home Registration Certificate",
+            "Biomedical No Dues Certificate",
+            "Photocopies Of The Boards Displayed In The Facade Of The Hospital Showing The Tariff Of Treatment Provided In The Hospital And The Code Of Patient Rights",
+            "If The Business Is In The Form Of A Company Or Partnership, A Copy Of The Registered Partnership, In Case Of A Company, A Copy Of The Articles Of Association Of The Company / A Copy Of The Registration Certificate Of The Office Of The Charity Commissioner, (...)",
+            "City Family Welfare Office, Pune M.N.P. Family Planning Surgery Letter From (If Maternity Bed)",
+            "Copy Of Registered Tenancy Agreement If The Place Of Business Is On Tenancy Agreement."
+          ],
+          "searchable_text": "Department: Health. Service: Renewal For License Of Application For Registration/ Renewal Of Registration Under Section 5 Of The Bombay Nursing Home Registration Act, 1949, Under Rules 4 And 6. Required documents: NOC Of Fire Brigade Department, Updated Registration Certificate Registered With Maharashtra Pollution Control Board, Updated Registration Certificates Of The Medical Practitioner Registered With Maharashtra Medical Council And Concerned Medical Councils Of Maharashtra State, Educational Certificates Of Nursing Cadre (Nurse With Qualification As Auxiliary Nursing Midwifery Or General Nursing Midwifery Is Mandatory) Copies Of Updated Registration Certificates Of Nurses Registered With Maharashtra Nursing Council, Receipt Of Payment Of Water Tax For Separate Water Connection With Meter, Medical Practitioners, Degree/Graduate Certificates of Medical Education, Degree/Graduate Certificates of Educational Enhancement, Certificates of Enhanced Educational Qualification Appointment Letters And Their Own Letter Of Acceptance Of Appointment In C (...), Receipt Of Income For The Current Year/Tax Collection And Taxation NOC Of Division, Photocopy Of Nursing Home Registration Certificate, Biomedical No Dues Certificate, Photocopies Of The Boards Displayed In The Facade Of The Hospital Showing The Tariff Of Treatment Provided In The Hospital And The Code Of Patient Rights, If The Business Is In The Form Of A Company Or Partnership, A Copy Of The Registered Partnership, In Case Of A Company, A Copy Of The Articles Of Association Of The Company / A Copy Of The Registration Certificate Of The Office Of The Charity Commissioner, (...), City Family Welfare Office, Pune M.N.P. Family Planning Surgery Letter From (If Maternity Bed), Copy Of Registered Tenancy Agreement If The Place Of Business Is On Tenancy Agreement."
+        },
+        "Renewal Of License For Marriage Hall, Lodging, Fruit - Ice , Roasted Grain, Salon/Beauty Parlour, Panpatti, Egg Selling/Poultry, Rasgular , Animal Stable": {
+          "name": "Renewal Of License For Marriage Hall, Lodging, Fruit - Ice , Roasted Grain, Salon/Beauty Parlour, Panpatti, Egg Selling/Poultry, Rasgular , Animal Stable",
+          "document_count": 5,
+          "documents": [
+            "Original License Book",
+            "Receipt Of Water Tax For The Current Year",
+            "NOC Of Fire Brigade Department",
+            "Receipt Of Income For The Current Year/Tax Collection And Taxation NOC Of Division",
+            "Printed Application In Favour Of Health Officer, Pune Municipal Corporation."
+          ],
+          "searchable_text": "Department: Health. Service: Renewal Of License For Marriage Hall, Lodging, Fruit - Ice , Roasted Grain, Salon/Beauty Parlour, Panpatti, Egg Selling/Poultry, Rasgular , Animal Stable. Required documents: Original License Book, Receipt Of Water Tax For The Current Year, NOC Of Fire Brigade Department, Receipt Of Income For The Current Year/Tax Collection And Taxation NOC Of Division, Printed Application In Favour Of Health Officer, Pune Municipal Corporation."
+        },
+        "Transfer Of License / Owner Name Change For Application For Registration/ Renewal Of Registration Under Section 5 Of The Bombay Nursing Home Registration Act, 1949, Under Rules 4 And 6": {
+          "name": "Transfer Of License / Owner Name Change For Application For Registration/ Renewal Of Registration Under Section 5 Of The Bombay Nursing Home Registration Act, 1949, Under Rules 4 And 6",
+          "document_count": 2,
+          "documents": [
+            "No Dues Certificate",
+            "Application Form With Reason"
+          ],
+          "searchable_text": "Department: Health. Service: Transfer Of License / Owner Name Change For Application For Registration/ Renewal Of Registration Under Section 5 Of The Bombay Nursing Home Registration Act, 1949, Under Rules 4 And 6. Required documents: No Dues Certificate, Application Form With Reason"
+        }
+      }
+    },
+    "PTAX": {
+      "name": "PTAX",
+      "service_count": 1,
+      "services": {
+        "PT5 - Property Tax Title Transfer": {
+          "name": "PT5 - Property Tax Title Transfer",
+          "document_count": 26,
+          "documents": [
+            "Affidavit Letter (Regarding Inheritance)",
+            "Death Certificate",
+            "Reward Letter",
+            "Affidavit Letter (Regarding Inheritance)",
+            "Issued Letter",
+            "Property Tax NOC",
+            "Government Certificate A Company Change Of Name",
+            "Society NOC (At New Case Need To Add Above Two Documents))",
+            "Index II",
+            "Property Tax NOC",
+            "Aggreement of Purchased(Kharedikhat) Document.",
+            "Property Tax NOC",
+            "7 | 12 Utara",
+            "Property Tax NOC",
+            "Death Certificate",
+            "Property Card Utara",
+            "Reward Letter",
+            "Property Tax NOC",
+            "Issued Letter",
+            "Affidavit Letter (Regarding Inheritance)",
+            "Reward Letter",
+            "Death Certificate",
+            "Property Tax NOC",
+            "With Refernce To  Hon.Collector Office Register Utara And Hon.Standing Committee Decision/ Letter Number:NSJA/5444 Dated 04 Feb 2010 Owner's Name ,Remaining Dues Affidavit,Property Tax NOC.",
+            "Property Tax NOC",
+            "Issued Letter"
+          ],
+          "searchable_text": "Department: PTAX. Service: PT5 - Property Tax Title Transfer. Required documents: Affidavit Letter (Regarding Inheritance), Death Certificate, Reward Letter, Affidavit Letter (Regarding Inheritance), Issued Letter, Property Tax NOC, Government Certificate A Company Change Of Name, Society NOC (At New Case Need To Add Above Two Documents)), Index II, Property Tax NOC, Aggreement of Purchased(Kharedikhat) Document., Property Tax NOC, 7 | 12 Utara, Property Tax NOC, Death Certificate, Property Card Utara, Reward Letter, Property Tax NOC, Issued Letter, Affidavit Letter (Regarding Inheritance), Reward Letter, Death Certificate, Property Tax NOC, With Refernce To  Hon.Collector Office Register Utara And Hon.Standing Committee Decision/ Letter Number:NSJA/5444 Dated 04 Feb 2010 Owner's Name ,Remaining Dues Affidavit,Property Tax NOC., Property Tax NOC, Issued Letter"
+        }
+      }
+    },
+    "Skysign": {
+      "name": "Skysign",
+      "service_count": 15,
+      "services": {
+        "Cancellation Of License": {
+          "name": "Cancellation Of License",
+          "document_count": 4,
+          "documents": [
+            "Application Form With Reason",
+            "If Proprietorship - Then Individual Application",
+            "No Dues Certificate",
+            "Original Certificate"
+          ],
+          "searchable_text": "Department: Skysign. Service: Cancellation Of License. Required documents: Application Form With Reason, If Proprietorship - Then Individual Application, No Dues Certificate, Original Certificate"
+        },
+        "Change In Number Of Partners": {
+          "name": "Change In Number Of Partners",
+          "document_count": 2,
+          "documents": [
+            "No Dues Certificate",
+            "Application Form With Reason"
+          ],
+          "searchable_text": "Department: Skysign. Service: Change In Number Of Partners. Required documents: No Dues Certificate, Application Form With Reason"
+        },
+        "Change Of Name Of Licensee/ Partner": {
+          "name": "Change Of Name Of Licensee/ Partner",
+          "document_count": 2,
+          "documents": [
+            "Application Form With Reason",
+            "No Dues Certificate"
+          ],
+          "searchable_text": "Department: Skysign. Service: Change Of Name Of Licensee/ Partner. Required documents: Application Form With Reason, No Dues Certificate"
+        },
+        "License Transfer / Change Of Name / Change Of Business (Sky Sign)": {
+          "name": "License Transfer / Change Of Name / Change Of Business (Sky Sign)",
+          "document_count": 2,
+          "documents": [
+            "Application Form With Reason",
+            "No Dues Certificate"
+          ],
+          "searchable_text": "Department: Skysign. Service: License Transfer / Change Of Name / Change Of Business (Sky Sign). Required documents: Application Form With Reason, No Dues Certificate"
+        },
+        "Moving Vehicle Hoarding License": {
+          "name": "Moving Vehicle Hoarding License",
+          "document_count": 25,
+          "documents": [
+            "Vehicle Fitness Certificate",
+            "Permission Of RTO Office",
+            "Vehicle Owner Consent Letter",
+            "Photograph Of The Vehicle From All Sides",
+            "Photograph Of The Vehicle From All Sides",
+            "Vehicle Fitness Certificate",
+            "Permission Of RTO Office",
+            "Vehicle Insurance Document",
+            "Vehicle Insurance Document",
+            "NOC Of Encrochment Department",
+            "NOC Of Encrochment Department",
+            "NOC Of Encrochment Department",
+            "Vehicle Owner Consent Letter",
+            "PUC Certificate",
+            "Vehicle TC",
+            "Vehicle Registration Certificate-RC",
+            "PUC Certificate",
+            "Driver's License",
+            "Valid License If Commercial Vehicle",
+            "Certificate Of Police Deputy Commissioner Traffic Department",
+            "Certificate Of Police Deputy Commissioner Traffic Department",
+            "Valid License If Commercial Vehicle",
+            "Driver's License",
+            "Vehicle TC",
+            "Vehicle Registration Certificate-RC"
+          ],
+          "searchable_text": "Department: Skysign. Service: Moving Vehicle Hoarding License. Required documents: Vehicle Fitness Certificate, Permission Of RTO Office, Vehicle Owner Consent Letter, Photograph Of The Vehicle From All Sides, Photograph Of The Vehicle From All Sides, Vehicle Fitness Certificate, Permission Of RTO Office, Vehicle Insurance Document, Vehicle Insurance Document, NOC Of Encrochment Department, NOC Of Encrochment Department, NOC Of Encrochment Department, Vehicle Owner Consent Letter, PUC Certificate, Vehicle TC, Vehicle Registration Certificate-RC, PUC Certificate, Driver's License, Valid License If Commercial Vehicle, Certificate Of Police Deputy Commissioner Traffic Department, Certificate Of Police Deputy Commissioner Traffic Department, Valid License If Commercial Vehicle, Driver's License, Vehicle TC, Vehicle Registration Certificate-RC"
+        },
+        "Secondary Copy Of License": {
+          "name": "Secondary Copy Of License",
+          "document_count": 1,
+          "documents": [
+            "Original License Book"
+          ],
+          "searchable_text": "Department: Skysign. Service: Secondary Copy Of License. Required documents: Original License Book"
+        },
+        "SP1 Storage": {
+          "name": "SP1 Storage",
+          "document_count": 15,
+          "documents": [
+            "No Objection Certificate For The Society Members Where The Business Is Situated (If Required)",
+            "Rental Agreement Receipt",
+            "Consent Letter",
+            "Partnership Letter",
+            "NOC  Of Construction Department",
+            "Applicant's Undertaking  (RS 500, Stamp Paper Notarized)",
+            "In The Name Of Deputy Commissioner, Pune Municipal Corporation, Printed Application",
+            "The Gram Panchayat NOC If The Business  Is In The Gram Panchayat  Zone",
+            "Business Space Maps With 3 Blue Print Sites Plans",
+            "Receipt Of Paid Property Tax & NOC",
+            "Shop Act License, Self Attested.",
+            "NOC Of Health Department",
+            "NOC Of Fire Brigade Department",
+            "If Business Is Under Galicha Vasti Nirmulan Then Related Department NOC",
+            "Article/Memorandum Of Association"
+          ],
+          "searchable_text": "Department: Skysign. Service: SP1 Storage. Required documents: No Objection Certificate For The Society Members Where The Business Is Situated (If Required), Rental Agreement Receipt, Consent Letter, Partnership Letter, NOC  Of Construction Department, Applicant's Undertaking  (RS 500, Stamp Paper Notarized), In The Name Of Deputy Commissioner, Pune Municipal Corporation, Printed Application, The Gram Panchayat NOC If The Business  Is In The Gram Panchayat  Zone, Business Space Maps With 3 Blue Print Sites Plans, Receipt Of Paid Property Tax & NOC, Shop Act License, Self Attested., NOC Of Health Department, NOC Of Fire Brigade Department, If Business Is Under Galicha Vasti Nirmulan Then Related Department NOC, Article/Memorandum Of Association"
+        },
+        "SP2 License Application For Storing Bamboo Coir, Coal Etc.": {
+          "name": "SP2 License Application For Storing Bamboo Coir, Coal Etc.",
+          "document_count": 16,
+          "documents": [
+            "Rental Agreement Receipt",
+            "In The Name Of Deputy Commissioner, Pune Municipal Corporation, Printed Application",
+            "Receipt Of Paid Property Tax & NOC",
+            "Shop Act License, Self Attested",
+            "Article/Memorandum Of Association",
+            "Business Space Maps With 3 Blue Print Sites Plans",
+            "Partnership Letter",
+            "If Business Is Under Galicha Vasti Nirmulan Then Related Department NOC",
+            "NOC  Of Construction Department",
+            "NOC Of Fire Brigade Department",
+            "Applicant's Undertaking  (RS 500, Stamp Paper Notarized)",
+            "NOC Of Health Department",
+            "The Gram Panchayat NOC If The Business  Is In The Gram Panchayat  Zone",
+            "Rent / Rental Agreement (If Occupancy Space Is Rented) / Non-Objectionable Letter Of Original Owner",
+            "Consent Letter",
+            "No Objection Certificate For The Society Members Where The Business Is Situated (If Required)"
+          ],
+          "searchable_text": "Department: Skysign. Service: SP2 License Application For Storing Bamboo Coir, Coal Etc.. Required documents: Rental Agreement Receipt, In The Name Of Deputy Commissioner, Pune Municipal Corporation, Printed Application, Receipt Of Paid Property Tax & NOC, Shop Act License, Self Attested, Article/Memorandum Of Association, Business Space Maps With 3 Blue Print Sites Plans, Partnership Letter, If Business Is Under Galicha Vasti Nirmulan Then Related Department NOC, NOC  Of Construction Department, NOC Of Fire Brigade Department, Applicant's Undertaking  (RS 500, Stamp Paper Notarized), NOC Of Health Department, The Gram Panchayat NOC If The Business  Is In The Gram Panchayat  Zone, Rent / Rental Agreement (If Occupancy Space Is Rented) / Non-Objectionable Letter Of Original Owner, Consent Letter, No Objection Certificate For The Society Members Where The Business Is Situated (If Required)"
+        },
+        "SP3 License For Creating Spices, Electroplating And Clothing Paint": {
+          "name": "SP3 License For Creating Spices, Electroplating And Clothing Paint",
+          "document_count": 19,
+          "documents": [
+            "Rental Agreement Receipt",
+            "No Objection Certificate For The Society Members Where The Business Is Situated (If Required)",
+            "Partnership Letter",
+            "Article/Memorandum Of Association",
+            "Article/Memorandum Of Association",
+            "The Gram Panchayat NOC If The Business  Is In The Gram Panchayat  Zone",
+            "Applicant's Undertaking  (RS 500, Stamp Paper Notarized)",
+            "NOC  Of Construction Department",
+            "If Business Is Under Galicha Vasti Nirmulan Then Related Department NOC",
+            "Receipt Of Income For The Current Year/Tax Collection And Taxation NOC Of Division",
+            "Business Space Maps With 3 Blue Print Sites Plans",
+            "In The Name Of Deputy Commissioner, Pune Municipal Corporation, Printed Application",
+            "Independent Tap Connection With Meter (Water Taps Payment Receipt)",
+            "The Gram Panchayat NOC If The Business  Is In The Gram Panchayat  Zone",
+            "NOC Of Health Department",
+            "Consent Letter",
+            "Drainage NOC",
+            "NOC Of Fire Brigade Department",
+            "Shop Act License, Self Attested"
+          ],
+          "searchable_text": "Department: Skysign. Service: SP3 License For Creating Spices, Electroplating And Clothing Paint. Required documents: Rental Agreement Receipt, No Objection Certificate For The Society Members Where The Business Is Situated (If Required), Partnership Letter, Article/Memorandum Of Association, Article/Memorandum Of Association, The Gram Panchayat NOC If The Business  Is In The Gram Panchayat  Zone, Applicant's Undertaking  (RS 500, Stamp Paper Notarized), NOC  Of Construction Department, If Business Is Under Galicha Vasti Nirmulan Then Related Department NOC, Receipt Of Income For The Current Year/Tax Collection And Taxation NOC Of Division, Business Space Maps With 3 Blue Print Sites Plans, In The Name Of Deputy Commissioner, Pune Municipal Corporation, Printed Application, Independent Tap Connection With Meter (Water Taps Payment Receipt), The Gram Panchayat NOC If The Business  Is In The Gram Panchayat  Zone, NOC Of Health Department, Consent Letter, Drainage NOC, NOC Of Fire Brigade Department, Shop Act License, Self Attested"
+        },
+        "SP4 License Renewal Application": {
+          "name": "SP4 License Renewal Application",
+          "document_count": 9,
+          "documents": [
+            "Applicant's Undertaking (Notarized On Rs. 500 Stamp Paper)",
+            "Copy Of Letter From Concerned Ward Office Regarding Approval Of Previous Renewal",
+            "Receipt Of Paid Property Tax / NOC",
+            "Owner's NOC Notarized (Rs.500 Stamp Paper)",
+            "Article/Memorandum Of Association",
+            "NOC Of Fire Brigade Department",
+            "The Gram Panchayat NOC If The Business  Is In The Gram Panchayat  Zone",
+            "Structural Stability Report",
+            "Upload Photo Showing License No. On Board & Distant Photo Showing Location Of The Advertisment Board"
+          ],
+          "searchable_text": "Department: Skysign. Service: SP4 License Renewal Application. Required documents: Applicant's Undertaking (Notarized On Rs. 500 Stamp Paper), Copy Of Letter From Concerned Ward Office Regarding Approval Of Previous Renewal, Receipt Of Paid Property Tax / NOC, Owner's NOC Notarized (Rs.500 Stamp Paper), Article/Memorandum Of Association, NOC Of Fire Brigade Department, The Gram Panchayat NOC If The Business  Is In The Gram Panchayat  Zone, Structural Stability Report, Upload Photo Showing License No. On Board & Distant Photo Showing Location Of The Advertisment Board"
+        },
+        "SP5 Permit Applications For Machinery": {
+          "name": "SP5 Permit Applications For Machinery",
+          "document_count": 18,
+          "documents": [
+            "NOC Of Health Department",
+            "NOC Of Fire Brigade Department",
+            "In The Name Of Deputy Commissioner, Pune Municipal Corporation, Printed Application",
+            "Business Space Maps With 3 Blue Print Sites Plans",
+            "Independent Tap Connection With Meter (Water Taps Payment Receipt)",
+            "If Business Is Under Galicha Vasti Nirmulan Then Related Department NOC",
+            "Receipt Of Income For The Current Year/Tax Collection And Taxation NOC Of Division",
+            "Article/Memorandum Of Association",
+            "NOC  Of Construction Department",
+            "No Objection Certificate For The Society Members Where The Business Is Situated (If Required)",
+            "Receipt Of Paid Property Tax & NOC",
+            "Consent Letter",
+            "NOC Of The Water Supply Department",
+            "Partnership Letter",
+            "Rental Agreement Receipt",
+            "Applicant's Undertaking  (RS 500, Stamp Paper Notarized)",
+            "Shop Act License, Self Attested.",
+            "The Gram Panchayat NOC If The Business  Is In The Gram Panchayat  Zone"
+          ],
+          "searchable_text": "Department: Skysign. Service: SP5 Permit Applications For Machinery. Required documents: NOC Of Health Department, NOC Of Fire Brigade Department, In The Name Of Deputy Commissioner, Pune Municipal Corporation, Printed Application, Business Space Maps With 3 Blue Print Sites Plans, Independent Tap Connection With Meter (Water Taps Payment Receipt), If Business Is Under Galicha Vasti Nirmulan Then Related Department NOC, Receipt Of Income For The Current Year/Tax Collection And Taxation NOC Of Division, Article/Memorandum Of Association, NOC  Of Construction Department, No Objection Certificate For The Society Members Where The Business Is Situated (If Required), Receipt Of Paid Property Tax & NOC, Consent Letter, NOC Of The Water Supply Department, Partnership Letter, Rental Agreement Receipt, Applicant's Undertaking  (RS 500, Stamp Paper Notarized), Shop Act License, Self Attested., The Gram Panchayat NOC If The Business  Is In The Gram Panchayat  Zone"
+        },
+        "SP6 Renewal Of Permit Applications For Machinery": {
+          "name": "SP6 Renewal Of Permit Applications For Machinery",
+          "document_count": 9,
+          "documents": [
+            "Applicant's Undertaking (Notarized On Rs. 500 Stamp Paper)",
+            "The Gram Panchayat NOC If The Business  Is In The Gram Panchayat  Zone",
+            "Upload Photo Showing License No. On Board & Distant Photo Showing Location Of The Advertisment Board",
+            "Article/Memorandum Of Association",
+            "Receipt Of Paid Property Tax / NOC",
+            "Owner's NOC Notarized (Rs.500 Stamp Paper)",
+            "NOC Of Fire Brigade Department",
+            "NOC  Of Construction Department",
+            "Copy Of Letter From Concerned Ward Office Regarding Approval Of Previous Renewal"
+          ],
+          "searchable_text": "Department: Skysign. Service: SP6 Renewal Of Permit Applications For Machinery. Required documents: Applicant's Undertaking (Notarized On Rs. 500 Stamp Paper), The Gram Panchayat NOC If The Business  Is In The Gram Panchayat  Zone, Upload Photo Showing License No. On Board & Distant Photo Showing Location Of The Advertisment Board, Article/Memorandum Of Association, Receipt Of Paid Property Tax / NOC, Owner's NOC Notarized (Rs.500 Stamp Paper), NOC Of Fire Brigade Department, NOC  Of Construction Department, Copy Of Letter From Concerned Ward Office Regarding Approval Of Previous Renewal"
+        },
+        "SP7 License Application For Sign Board": {
+          "name": "SP7 License Application For Sign Board",
+          "document_count": 10,
+          "documents": [
+            "Applicant's Undertaking  (RS 500, Stamp Paper Notarized)",
+            "Acceptance(Construction Completion Certificate For Terrace Or Wall)",
+            "Structural Stability Report With Map",
+            "Photograph Of Land In The Advertisement Panel",
+            "Applicant E-Mail",
+            "Shop Act License",
+            "Business Space Maps With 3 Blue Print Sites Plans",
+            "Receipt Of Paid Property Tax & NOC",
+            "Rental Agreement Receipt",
+            "Owner’s Consent Sheet(On Rs. 500.00 Stamp Paper)"
+          ],
+          "searchable_text": "Department: Skysign. Service: SP7 License Application For Sign Board. Required documents: Applicant's Undertaking  (RS 500, Stamp Paper Notarized), Acceptance(Construction Completion Certificate For Terrace Or Wall), Structural Stability Report With Map, Photograph Of Land In The Advertisement Panel, Applicant E-Mail, Shop Act License, Business Space Maps With 3 Blue Print Sites Plans, Receipt Of Paid Property Tax & NOC, Rental Agreement Receipt, Owner’s Consent Sheet(On Rs. 500.00 Stamp Paper)"
+        },
+        "SP7 License Application For Sky Sign": {
+          "name": "SP7 License Application For Sky Sign",
+          "document_count": 31,
+          "documents": [
+            "Photograph Of Marked Skysign With Latitude & Longitude",
+            "If The Land On Which Advertisement Is To Be Displayed Is Given On Lease By A Public Authority No Objection Certificate From The Lesser Is Also Required",
+            "In The Name Of Deputy Commissioner, Pune Municipal Corporation, Printed Application",
+            "Acceptance(Construction Completion Certificate For Terrace Or Wall)",
+            "Advertiser E-Mail",
+            "Affidavit Of Adversting Fee (Rs 500 Stamp Paper)",
+            "If Business Is Under Galicha Vasti Nirmulan Then Related Department NOC",
+            "Photograph Of Land In The Advertisement Panel",
+            "Architect's Certificate",
+            "Structural Stability Report With Map",
+            "Certificate Of Tree Authority AMC (If Terrace Then Not Applicable)",
+            "In The Certificate Of Police Deputy Commissioner Traffic Department",
+            "Applicant's Undertaking  (RS 500, Stamp Paper Notarized)",
+            "Owner’s Consent Sheet(On Rs. 500.00 Stamp Paper)",
+            "Rental Agreement Receipt",
+            "Receipt Of Paid Property Tax & NOC",
+            "Business Space Maps With 3 Blue Print Sites Plans",
+            "Consent Letter",
+            "No Objection Certificate (NOC) From The Landlord Of The Land Or Building Over Which Advertisement Is Proposed to Be Displayed",
+            "In Case Of Hoarding On The Terrace Of A Building. No Objection Certificate & The Certified Copy Of The Resolution Duly Passed In The General Body Meeting. In Other Cases, The No Objection Certificate From 2/3rd Members Of The Building Is Necessary",
+            "Photograph Of Marked Skysign 10 x 8\" (Two Copies)\"",
+            "The Structural Design Or Plan, Approved By A Licensed Structural Engineer",
+            "Landlord's/Applicant/Advertise Agency Property Tax No Dues Certificate",
+            "The Registration Certificate Of General Service Tax (GST)",
+            "As Per R&R 2022 Rules 24(1) Consent (On Rs.500/- Stamp Paper) In Writing From Landlord's/Applicant/Advertise Agency",
+            "If Necessary, The Competent Authority Will Seek A No Objection Certificate From The Competent Officer Of The Police (Traffic) Department And The Parks Department Of The Municipal Corporation",
+            "Two Copies Of The Location Plan Indicating Presence Of Any Trees Or Any Other Hoarding Within 40 Meters Of The Location Along The Same Alignment And Dimensions Thereof. No Objection Certificate From The Office Of Traffic Department And Garden Department Of (...)",
+            "Structural Engineer's Stability Certificate & Drawings",
+            "No Objection Certificate From The Civil Aviation Department Of The Government Of India Wherever Necessary",
+            "Two Copies Of The Design And Colour Scheme And Sketch Showing The Exact Location Of The Proposed Site In Question, Including Computer Generated Design Image Along With External Lighting Fixtures",
+            "The Structural Stability Certificate, From Licensed Structural Engineer, Of The Building On Which The Advertisement Is To Be Erected And The Structural Stability Certificate Of The Hoarding Structure"
+          ],
+          "searchable_text": "Department: Skysign. Service: SP7 License Application For Sky Sign. Required documents: Photograph Of Marked Skysign With Latitude & Longitude, If The Land On Which Advertisement Is To Be Displayed Is Given On Lease By A Public Authority No Objection Certificate From The Lesser Is Also Required, In The Name Of Deputy Commissioner, Pune Municipal Corporation, Printed Application, Acceptance(Construction Completion Certificate For Terrace Or Wall), Advertiser E-Mail, Affidavit Of Adversting Fee (Rs 500 Stamp Paper), If Business Is Under Galicha Vasti Nirmulan Then Related Department NOC, Photograph Of Land In The Advertisement Panel, Architect's Certificate, Structural Stability Report With Map, Certificate Of Tree Authority AMC (If Terrace Then Not Applicable), In The Certificate Of Police Deputy Commissioner Traffic Department, Applicant's Undertaking  (RS 500, Stamp Paper Notarized), Owner’s Consent Sheet(On Rs. 500.00 Stamp Paper), Rental Agreement Receipt, Receipt Of Paid Property Tax & NOC, Business Space Maps With 3 Blue Print Sites Plans, Consent Letter, No Objection Certificate (NOC) From The Landlord Of The Land Or Building Over Which Advertisement Is Proposed to Be Displayed, In Case Of Hoarding On The Terrace Of A Building. No Objection Certificate & The Certified Copy Of The Resolution Duly Passed In The General Body Meeting. In Other Cases, The No Objection Certificate From 2/3rd Members Of The Building Is Necessary, Photograph Of Marked Skysign 10 x 8\" (Two Copies)\", The Structural Design Or Plan, Approved By A Licensed Structural Engineer, Landlord's/Applicant/Advertise Agency Property Tax No Dues Certificate, The Registration Certificate Of General Service Tax (GST), As Per R&R 2022 Rules 24(1) Consent (On Rs.500/- Stamp Paper) In Writing From Landlord's/Applicant/Advertise Agency, If Necessary, The Competent Authority Will Seek A No Objection Certificate From The Competent Officer Of The Police (Traffic) Department And The Parks Department Of The Municipal Corporation, Two Copies Of The Location Plan Indicating Presence Of Any Trees Or Any Other Hoarding Within 40 Meters Of The Location Along The Same Alignment And Dimensions Thereof. No Objection Certificate From The Office Of Traffic Department And Garden Department Of (...), Structural Engineer's Stability Certificate & Drawings, No Objection Certificate From The Civil Aviation Department Of The Government Of India Wherever Necessary, Two Copies Of The Design And Colour Scheme And Sketch Showing The Exact Location Of The Proposed Site In Question, Including Computer Generated Design Image Along With External Lighting Fixtures, The Structural Stability Certificate, From Licensed Structural Engineer, Of The Building On Which The Advertisement Is To Be Erected And The Structural Stability Certificate Of The Hoarding Structure"
+        },
+        "SP8 Renewal Application Of Advertising License": {
+          "name": "SP8 Renewal Application Of Advertising License",
+          "document_count": 16,
+          "documents": [
+            "As Per R&R 2022 Rules 24(1) Consent (On Rs.500/- Stamp Paper) In Writing From Landlord's/Applicant/Advertise Agency",
+            "Copy Of License (Form C) Issued By Municipal Corporation For Advertising Boards",
+            "Structural Engineer's Stability Certificate & Drawings",
+            "Landlord's/Applicant/Advertise Agency Property Tax No Dues Certificate",
+            "Last Year License Fee Receipt",
+            "Two Copies Of 10x 8\" Photograph Of The Existing Hoarding With License Code\"",
+            "Copy Of Letter From Concerned Ward Office Regarding Approval Of Previous Renewal",
+            "Applicant's Undertaking (Notarized On Rs. 500 Stamp Paper)",
+            "SkySign Licence Form C",
+            "Completion Certificate / Building Stability (If Board Is On Wall Or Terrace)",
+            "Structural Stability Report",
+            "Advertisment Board Holder's G.S.T Attested Copy Of Registration Certificate",
+            "Advertisement Board Renewal Form(SP 8)",
+            "Owner's NOC Notarized (Rs.500 Stamp Paper)",
+            "Receipt Of Paid Property Tax / NOC",
+            "Upload Photo Showing License No. On Board & Distant Photo Showing Location Of The Advertisment Board"
+          ],
+          "searchable_text": "Department: Skysign. Service: SP8 Renewal Application Of Advertising License. Required documents: As Per R&R 2022 Rules 24(1) Consent (On Rs.500/- Stamp Paper) In Writing From Landlord's/Applicant/Advertise Agency, Copy Of License (Form C) Issued By Municipal Corporation For Advertising Boards, Structural Engineer's Stability Certificate & Drawings, Landlord's/Applicant/Advertise Agency Property Tax No Dues Certificate, Last Year License Fee Receipt, Two Copies Of 10x 8\" Photograph Of The Existing Hoarding With License Code\", Copy Of Letter From Concerned Ward Office Regarding Approval Of Previous Renewal, Applicant's Undertaking (Notarized On Rs. 500 Stamp Paper), SkySign Licence Form C, Completion Certificate / Building Stability (If Board Is On Wall Or Terrace), Structural Stability Report, Advertisment Board Holder's G.S.T Attested Copy Of Registration Certificate, Advertisement Board Renewal Form(SP 8), Owner's NOC Notarized (Rs.500 Stamp Paper), Receipt Of Paid Property Tax / NOC, Upload Photo Showing License No. On Board & Distant Photo Showing Location Of The Advertisment Board"
+        }
+      }
+    },
+    "Tree": {
+      "name": "Tree",
+      "service_count": 2,
+      "services": {
+        "Branch Cutting": {
+          "name": "Branch Cutting",
+          "document_count": 2,
+          "documents": [
+            "Undertaking Form",
+            "Photo Of The Branch To Be Cut (We Can Upload Multiple Photo Here)"
+          ],
+          "searchable_text": "Department: Tree. Service: Branch Cutting. Required documents: Undertaking Form, Photo Of The Branch To Be Cut (We Can Upload Multiple Photo Here)"
+        },
+        "Tree Cutting And Replantation": {
+          "name": "Tree Cutting And Replantation",
+          "document_count": 31,
+          "documents": [
+            "Tree Photo",
+            "C-Form",
+            "D-Form",
+            "Approved Map Signed By Competent Engineer",
+            "Work Order Copy",
+            "Tree Photo",
+            "Color Logic Map (Cut Tree In Red Color & 3 Plant Tree In Blue Color)",
+            "Commencement Certificate",
+            "Photo Of The Branch To Be Cut (We Can Upload Multiple Photo Here)",
+            "Index Information",
+            "D-Form",
+            "C-Form",
+            "D-Form",
+            "C-Form",
+            "C-Form",
+            "D-Form",
+            "Index Information",
+            "D-Form",
+            "Tree Photo",
+            "Index II",
+            "Map",
+            "Property Tax NOC",
+            "7/12 Tax Bill",
+            "Architect Undertaken Letter",
+            "C-Form",
+            "Tree Photo",
+            "C-Form",
+            "D-Form",
+            "C-Form",
+            "D-Form",
+            "Provisional NOC"
+          ],
+          "searchable_text": "Department: Tree. Service: Tree Cutting And Replantation. Required documents: Tree Photo, C-Form, D-Form, Approved Map Signed By Competent Engineer, Work Order Copy, Tree Photo, Color Logic Map (Cut Tree In Red Color & 3 Plant Tree In Blue Color), Commencement Certificate, Photo Of The Branch To Be Cut (We Can Upload Multiple Photo Here), Index Information, D-Form, C-Form, D-Form, C-Form, C-Form, D-Form, Index Information, D-Form, Tree Photo, Index II, Map, Property Tax NOC, 7/12 Tax Bill, Architect Undertaken Letter, C-Form, Tree Photo, C-Form, D-Form, C-Form, D-Form, Provisional NOC"
+        }
+      }
+    },
+    "water": {
+      "name": "water",
+      "service_count": 6,
+      "services": {
+        "Change In Ownership/ Change In Name": {
+          "name": "Change In Ownership/ Change In Name",
+          "document_count": 6,
+          "documents": [
+            "Affidavit",
+            "Death Certificate",
+            "Purchase Letter",
+            "Photo Copy Of MSEDCL Bill ( Light Bill), Self Attested",
+            "Index II",
+            "Paid Property Tax Receipt/ Property Tax NOC"
+          ],
+          "searchable_text": "Department: water. Service: Change In Ownership/ Change In Name. Required documents: Affidavit, Death Certificate, Purchase Letter, Photo Copy Of MSEDCL Bill ( Light Bill), Self Attested, Index II, Paid Property Tax Receipt/ Property Tax NOC"
+        },
+        "Changing The Connection Size": {
+          "name": "Changing The Connection Size",
+          "document_count": 3,
+          "documents": [
+            "Water Tax Bill",
+            "Aadhaar Card",
+            "Property Tax Bill"
+          ],
+          "searchable_text": "Department: water. Service: Changing The Connection Size. Required documents: Water Tax Bill, Aadhaar Card, Property Tax Bill"
+        },
+        "New/ Reconnect Water Connection": {
+          "name": "New/ Reconnect Water Connection",
+          "document_count": 29,
+          "documents": [
+            "Building Sanctioned Plan/Drawing Map",
+            "Water Line Layout Plan",
+            "Applicant's Undertaking On Stamp Paper(RS 500, Notarized)",
+            "Applicant's Undertaking On Stamp Paper(RS 500, Notarized)",
+            "Bhogvata Patra(Occupancy Certificate)",
+            "Owner NOC",
+            "Bhogvata Patra(Occupancy Certificate)",
+            "Valid Plumbing License",
+            "Paid Property Tax Receipt/ Property Tax NOC",
+            "Water Line Layout Plan",
+            "Building Sanctioned Plan/Drawing Map",
+            "Paid Property Tax Receipt/ Property Tax NOC",
+            "Water Line Development Charges/Water Line Development NOC",
+            "Valid Plumbing License",
+            "Meter NOC",
+            "Water Line Development Charges/Water Line Development NOC",
+            "Valid Plumbing License",
+            "Applicant's Undertaking On Stamp Paper(RS 500, Notarized)",
+            "If Tenant No Objection Letter From Owner",
+            "Society NOC",
+            "Medical Certificate (MBBS Only)",
+            "Meter NOC",
+            "Bhogvata Patra(Occupancy Certificate)",
+            "Shop Act License, Self Attested",
+            "Water Line Layout Plan",
+            "Building Sanctioned Plan/Drawing Map",
+            "Paid Property Tax Receipt/ Property Tax NOC",
+            "Water Line Development Charges/Water Line Development NOC",
+            "Meter NOC"
+          ],
+          "searchable_text": "Department: water. Service: New/ Reconnect Water Connection. Required documents: Building Sanctioned Plan/Drawing Map, Water Line Layout Plan, Applicant's Undertaking On Stamp Paper(RS 500, Notarized), Applicant's Undertaking On Stamp Paper(RS 500, Notarized), Bhogvata Patra(Occupancy Certificate), Owner NOC, Bhogvata Patra(Occupancy Certificate), Valid Plumbing License, Paid Property Tax Receipt/ Property Tax NOC, Water Line Layout Plan, Building Sanctioned Plan/Drawing Map, Paid Property Tax Receipt/ Property Tax NOC, Water Line Development Charges/Water Line Development NOC, Valid Plumbing License, Meter NOC, Water Line Development Charges/Water Line Development NOC, Valid Plumbing License, Applicant's Undertaking On Stamp Paper(RS 500, Notarized), If Tenant No Objection Letter From Owner, Society NOC, Medical Certificate (MBBS Only), Meter NOC, Bhogvata Patra(Occupancy Certificate), Shop Act License, Self Attested, Water Line Layout Plan, Building Sanctioned Plan/Drawing Map, Paid Property Tax Receipt/ Property Tax NOC, Water Line Development Charges/Water Line Development NOC, Meter NOC"
+        },
+        "Plumbing License / Renewal": {
+          "name": "Plumbing License / Renewal",
+          "document_count": 8,
+          "documents": [
+            "Ration Card",
+            "Exam Certificate For Plumbing",
+            "Certificate Of Completion Of Academics(For Architects, Engineers, ITI)",
+            "3 Years Of Experience Certificates Of Two Builders Or Architects(Architechts Only)",
+            "Identity Proof(Driving License, Pan Card, Voter Id)",
+            "School Leaving Certificate(7th Pass Only)",
+            "Plumber Photo",
+            "Plumber Photo"
+          ],
+          "searchable_text": "Department: water. Service: Plumbing License / Renewal. Required documents: Ration Card, Exam Certificate For Plumbing, Certificate Of Completion Of Academics(For Architects, Engineers, ITI), 3 Years Of Experience Certificates Of Two Builders Or Architects(Architechts Only), Identity Proof(Driving License, Pan Card, Voter Id), School Leaving Certificate(7th Pass Only), Plumber Photo, Plumber Photo"
+        },
+        "Tap Repair": {
+          "name": "Tap Repair",
+          "document_count": 3,
+          "documents": [
+            "Water Tax Bill",
+            "Aadhaar Card",
+            "Property Tax Bill"
+          ],
+          "searchable_text": "Department: water. Service: Tap Repair. Required documents: Water Tax Bill, Aadhaar Card, Property Tax Bill"
+        },
+        "Temporary Permanent Disconnection Of Water Connection": {
+          "name": "Temporary Permanent Disconnection Of Water Connection",
+          "document_count": 2,
+          "documents": [
+            "Paid Property Tax Receipt/ Property Tax NOC",
+            "Applicant Identification Proof (Aadhaar Card/PAN Card/Driving License)"
+          ],
+          "searchable_text": "Department: water. Service: Temporary Permanent Disconnection Of Water Connection. Required documents: Paid Property Tax Receipt/ Property Tax NOC, Applicant Identification Proof (Aadhaar Card/PAN Card/Driving License)"
+        }
+      }
+    }
+  }
+}
